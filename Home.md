@@ -1,5 +1,7 @@
-Welcome to the Torni-Juegos wiki!
+# Bienvenido a la wiki de Torni-Juegos
 
-[[Restricciones]] del proyecto.
+A continuación se indican los distintos apartados que tiene la wiki:
 
-Descripción de los [[Campos]]
+* [[Restricciones]] del proyecto.
+
+* Descripción de los [[Campos]]
