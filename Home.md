@@ -4,4 +4,4 @@ A continuación se indican los distintos apartados que tiene la wiki:
 
 * [[Restricciones]] del proyecto.
 
-* Descripción de los [[Campos]]
+* Descripción de los [[Atributos de Clase]]
