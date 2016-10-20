@@ -1,6 +1,6 @@
 Welcome to the Torni-Juegos wiki!
 
-## Descripcion
+## Restricciones
 Torni-Juegos es un gestor de torneos de juegos de cualquier plataforma y de cualquier tipo. 
 
 * El gestor de torneos contendrá de uno a varios juegos. Estos juegos no podrán repetirse en el gestor. Esta gestión solo la puede hacer el administrador.
@@ -13,7 +13,3 @@ Torni-Juegos es un gestor de torneos de juegos de cualquier plataforma y de cual
 
 * El sponsor podrá gestionar un torneo. Podrá crear tantas torneos como desee, siempre y cuando no coincida sus fechas.
 
-* Un juego tendrá un nombre, una descripción, una categoría. Un juego estará compuesto por 0 o muchos torneos. 
-* Un torneo tendrá un nombre, un sponsor, máximo de grupos participantes, fecha inicio, fecha fin, premio.
-* Un participante y un administrador tienen un nombre, dni, fechaNacimiento, sexo
-* Un grupo esta formado por participantes, tiene un numero máximo de participantes. 
