@@ -13,3 +13,5 @@ Torni-Juegos es un gestor de torneos de juegos de cualquier plataforma y de cual
 
 * El sponsor podrá gestionar un torneo. Podrá crear tantas torneos como desee, siempre y cuando no coincida sus fechas.
 
+
+[[Campos]]
