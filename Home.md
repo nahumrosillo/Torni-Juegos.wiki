@@ -127,7 +127,9 @@ Inscripción del torneo A:
 0. - Atrás
 1. - Introducir Nombre
 2. - Introducir DNI
-3. - Guardar
+3. - Introducir fNac
+4. - Introducir sexo
+5. - Guardar
 >
 ----------------------------
 0. - Atrás
