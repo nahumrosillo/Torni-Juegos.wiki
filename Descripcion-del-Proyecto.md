@@ -13,17 +13,17 @@ Torni-Juegos ofrece soporte en todas las áreas:
 
 ## Características
 
-* Gestión
+* **Gestión**
  * Establece un Superadministrador.
  * Dar de alta/baja a Administradores.
  * Dar de alta/baja a Patrocinadores.
  * Dar de alta/baja a Jugadores.
 
-* Calendario
+* **Calendario**
  * Fechas manuales: Elige cuando comienza tu torneo y que fechas tendrán cada partido.
  * Fechas automáticas: Deja que el software las decida por ti.
 
-* Torneos
+* **Torneos**
  * Competiciones ilimitadas
  * Cualquier juego: Desde juegos de mesa como el ajedrez hasta el último juego digital del momento.
  * Ranking de jugadores por torneos.
@@ -31,17 +31,17 @@ Torni-Juegos ofrece soporte en todas las áreas:
  * Elige el numero de participantes máximos y mínimos.
  * Con premio o sin premio para el equipo ganador.
 
-* Partido
+* **Partido**
  * Establece una fecha y su duración.
  * Solo compiten 2 equipos.
  * Resultado del partido en tiempo real.
 
-* Inscripciones
+* **Inscripciones**
  * Establece un periodo de tiempo en el cual los jugadores pueden inscribirse, antes de iniciar el torneo.
  * Emparejamiento Manual: El participante elige el equipo que desea unirse.
  * Emparejamiento Automático: El software asigna al jugador a un equipo cualesquiera.
 
-* Consultas Online
+* **Consultas Online**
  * Visualiza los resultados en tiempo real de un partido en juego.
  * Resultados de los últimos partidos jugados.
  * Próximos partidos que se jugarán.
