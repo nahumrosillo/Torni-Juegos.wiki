@@ -56,6 +56,8 @@ Introduzca el torneo en el que participar:
 ----------------------------
 ...
 
+Una vez introducido un torneo válido, pasaría al menú siguiente.
+
 ### Tercera pantalla: Pantalla de torneo
 
 >
@@ -73,6 +75,8 @@ Torneo A:
 Introduzca una opción:
 ----------------------------
 ...
+
+Una vez introducido una opción válida, pasaría a uno de los posibles menús que ahora se detallan.
 
 ### Cuarta pantalla: Ver jugadores
 >
@@ -104,6 +108,26 @@ Clasificación del torneo A:
 * 1º Jose del Hierro
 * 2º Panchita Juarez
 * 3º Pedro Hidalgo
+>
+----------------------------
+0. - Atrás
+>
+Introduzca una opción:
+----------------------------
+...
+
+### Cuarta pantalla: Inscribirme en el torneo
+>
+----------------------------
+Programa Torni-Juegos
+----------------------------
+----------------------------
+Inscripción del torneo A:
+----------------------------
+0. - Atrás
+1. - Introducir Nombre
+2. - Introducir DNI
+3. - Guardar
 >
 ----------------------------
 0. - Atrás
