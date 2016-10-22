@@ -73,3 +73,41 @@ Torneo A:
 Introduzca una opción:
 ----------------------------
 ...
+
+### Cuarta pantalla: Ver jugadores
+>
+----------------------------
+Programa Torni-Juegos
+----------------------------
+----------------------------
+Jugadores del torneo A:
+----------------------------
+* Jose del Hierro
+* Panchita Juarez
+* Pedro Hidalgo
+>
+----------------------------
+0. - Atrás
+>
+Introduzca una opción:
+----------------------------
+...
+
+### Cuarta pantalla: Ver clasificación
+>
+----------------------------
+Programa Torni-Juegos
+----------------------------
+----------------------------
+Clasificación del torneo A:
+----------------------------
+* 1º Jose del Hierro
+* 2º Panchita Juarez
+* 3º Pedro Hidalgo
+>
+----------------------------
+0. - Atrás
+>
+Introduzca una opción:
+----------------------------
+...
