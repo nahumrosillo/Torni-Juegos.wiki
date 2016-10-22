@@ -36,7 +36,7 @@ Torni-Juegos ofrece soporte en todas las áreas:
  * Emparejamiento Manual: El participante elige el equipo que desea unirse.
  * Emparejamiento Automático: El software asigna al jugador a un equipo cualesquiera.
 
-* Avisos Online
+* Consultas Online
  * Visualiza los resultados en tiempo real de un partido en juego.
  * Resultados de los últimos partidos jugados.
  * Próximos partidos que se jugarán
