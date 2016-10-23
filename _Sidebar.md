@@ -1,7 +1,7 @@
 ## Tabla de Contenidos
  * [[Home]]
+ * [[Descripcion del Proyecto]]
  * [[Requisitos]]
-   * [[Descripcion del Proyecto]]
    * [[Lista de Requisitos]]
    * [[Diagramas de Caso de Uso]]
    * [[Casos de Usos]]
