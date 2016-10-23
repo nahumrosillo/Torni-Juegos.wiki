@@ -28,5 +28,7 @@
 
 * Una vez creado un torneo no será posible modificar ningún parámetro del torneo.
 
+* Un patrocinador podrá crear tantos torneos desee siempre y cuando no coincida ninguna de sus fecha entre fecha de inscripción y fecha final. Podrá establecer un premio. Un jugador solamente podrá crear un torneo y sin premio, tendrá que esperar a que acabe para volver a crear otro.
+
 
 ***
