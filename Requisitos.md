@@ -22,9 +22,11 @@
  * **Número mínimo de participantes**: número de jugadores mínimo que van a participar. Tiene que ser mayor o igual que 2.
  * **Número máximo de participantes**: número de jugadores máximo que pueden participar. Tiene que ser un numero par para evitar que algún jugador quede fuera.
 
-* Desde la fecha de inscripción hasta la fecha de inicio, cualquier jugador podrá inscribirse al torneo siempre y cuando haya cupo. El jugador podrá elegir el equipo o bien dejarle al sistema que lo decida él. Pasado este tiempo se cierran las inscripciones y comienza el torneo. Si no se ha alcanzado el número máximo de jugadores, entonces el torneo acaba por falta de jugadores. En caso contrario comienza el torneo con el primer partido.
+* Desde la fecha de inscripción hasta la fecha de inicio, cualquier jugador podrá inscribirse o desinscribirse al torneo siempre y cuando haya cupo. El jugador podrá elegir el equipo o bien dejarle al sistema que lo decida él. Pasado este tiempo se cierran las inscripciones y comienza el torneo. Si no se ha alcanzado el número máximo de jugadores, entonces el torneo acaba por falta de jugadores. En caso contrario comienza el torneo con el primer partido.
 
-* Un jugador no podrá inscribirse en un torneo si previamente ya está inscrito en otro en el mismo periodo de tiempo. Los torneos requieren estar con total disponibilidad desde la fecha de inscripción hasta la fecha que termina, por ello, no se permite inscribirse en varios torneos que coincidan.
+* Un jugador no podrá inscribirse en un torneo si previamente ya está inscrito en otro en el mismo periodo de tiempo. Los torneos requieren estar con total disponibilidad desde la fecha de inscripción hasta la fecha que termina, por ello, no se permite inscribirse en varios torneos comprendidos entre la fecha de inscripción y la fecha final.
+
+* Una vez creado un torneo no será posible modificar ningún parámetro del torneo.
 
 
 ***
