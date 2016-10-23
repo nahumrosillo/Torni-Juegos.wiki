@@ -21,6 +21,9 @@
  * **Fecha fin**: Finaliza el torneo, es la fecha del ultimo partido.
  * **Número mínimo de participantes**: número de jugadores mínimo que van a participar. Tiene que ser mayor o igual que 2.
  * **Número máximo de participantes**: número de jugadores máximo que pueden participar. Tiene que ser un numero par para evitar que algún jugador quede fuera.
+ * **Premio**: premio en metálico para el ganador. Solo para los patrocinadores.
+
+* El creador del torneo, podrá establecer la fecha de los partidos o bien dejar al sistema para que lo decida.
 
 * Desde la fecha de inscripción hasta la fecha de inicio, cualquier jugador podrá inscribirse o desinscribirse al torneo siempre y cuando haya cupo. El jugador podrá elegir el equipo o bien dejarle al sistema que lo decida él. Pasado este tiempo se cierran las inscripciones y comienza el torneo. Si no se ha alcanzado el número máximo de jugadores, entonces el torneo acaba por falta de jugadores. En caso contrario comienza el torneo con el primer partido.
 
@@ -36,4 +39,4 @@
 
 ### Partido
 
-
+* Cada partido del torneo tendrá una fecha 
