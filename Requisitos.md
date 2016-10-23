@@ -24,11 +24,16 @@
 
 * Desde la fecha de inscripción hasta la fecha de inicio, cualquier jugador podrá inscribirse o desinscribirse al torneo siempre y cuando haya cupo. El jugador podrá elegir el equipo o bien dejarle al sistema que lo decida él. Pasado este tiempo se cierran las inscripciones y comienza el torneo. Si no se ha alcanzado el número máximo de jugadores, entonces el torneo acaba por falta de jugadores. En caso contrario comienza el torneo con el primer partido.
 
+* Si un jugador abandona el torneo o abandona un partido, entonces ese equipo queda descalificado.
+
 * Un jugador no podrá inscribirse en un torneo si previamente ya está inscrito en otro en el mismo periodo de tiempo. Los torneos requieren estar con total disponibilidad desde la fecha de inscripción hasta la fecha que termina, por ello, no se permite inscribirse en varios torneos comprendidos entre la fecha de inscripción y la fecha final.
 
 * Una vez creado un torneo no será posible modificar ningún parámetro del torneo.
 
 * Un patrocinador podrá crear tantos torneos desee siempre y cuando no coincida ninguna de sus fecha entre fecha de inscripción y fecha final. Podrá establecer un premio. Un jugador solamente podrá crear un torneo y sin premio, tendrá que esperar a que acabe para volver a crear otro.
 
-
 ***
+
+### Partido
+
+
