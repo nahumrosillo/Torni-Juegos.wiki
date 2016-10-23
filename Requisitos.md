@@ -2,13 +2,17 @@
 
 ### Usuario
 
-* Superadministrador: Solo habrá uno y será quien pueda dar de alta y de baja a los administradores.
+* **Superadministrador**: Solo habrá uno y será quien pueda dar de alta y de baja a los administradores.
 
-* Administrador: Son los encargados de gestionar a los patrocinadores. Y gestionar juegos.
+* **Administrador**: Son los encargados de gestionar a los patrocinadores. Y gestionar juegos.
 
-* Patrocinador: Encargados de gestionar torneos con premio dentro de cada juego.
+* **Patrocinador**: Encargados de gestionar torneos con premio dentro de cada juego.
 
-* Jugador: Se inscriben en torneos para jugar, o bien, pueden crear sus propios torneos.
+* **Jugador**: Se inscriben en torneos para jugar, o bien, pueden crear sus propios torneos.
+
+* **Grupo**: Formado por un grupo de jugadores. El tamaño lo indicará el jugador o el patrocinador al crear el torneo.
+
+* Tienen un nombre, dni, fecha de nacimiento y un sexo.
 
 ***
 
