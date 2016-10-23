@@ -8,9 +8,9 @@ Torni-Juegos es un software para crear, administrar, organizar y gestionar torne
 * Superadministrador: Máximo responsable con los máximos privilegios del software.
 * Administradores: Poseen los máximos privilegios.
 * Patrocinadores: Añade patrocinadores para que gestionen torneos con grandes premios.
-* Jugadores: Participa en torneos creados por patrocinadores o crea el tuyo propio. 
+* Jugadores: Participa en torneos creados otro jugadores o por patrocinadores. También puedes crea el tuyo propio. 
 
-## Características
+## Características del Software
 
 * **Gestión**
  * Establece un Superadministrador.
