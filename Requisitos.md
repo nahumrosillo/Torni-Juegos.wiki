@@ -25,7 +25,7 @@
 
 * El creador del torneo, podrá establecer la fecha de los partidos o bien dejar al sistema para que lo decida.
 
-* Desde la fecha de inscripción hasta la fecha de inicio, cualquier jugador podrá inscribirse o desinscribirse al torneo siempre y cuando haya cupo. El jugador podrá elegir el equipo o bien dejarle al sistema que lo decida él. Pasado este tiempo se cierran las inscripciones y comienza el torneo. Si no se ha alcanzado el número máximo de jugadores, entonces el torneo acaba por falta de jugadores. En caso contrario comienza el torneo con el primer partido.
+* Desde la fecha de inscripción hasta la fecha de inicio, cualquier jugador podrá inscribirse o desinscribirse al torneo siempre y cuando haya cupo. El jugador podrá elegir el grupo o bien dejarle al sistema que lo decida él. Pasado este tiempo se cierran las inscripciones y comienza el torneo. Si no se ha alcanzado el número máximo de jugadores, entonces el torneo acaba por falta de jugadores. En caso contrario comienza el torneo con el primer partido.
 
 * Si un jugador abandona el torneo o abandona un partido, entonces ese equipo queda descalificado.
 
@@ -33,10 +33,15 @@
 
 * Una vez creado un torneo no será posible modificar ningún parámetro del torneo.
 
-* Un patrocinador podrá crear tantos torneos desee siempre y cuando no coincida ninguna de sus fecha entre fecha de inscripción y fecha final. Podrá establecer un premio. Un jugador solamente podrá crear un torneo y sin premio, tendrá que esperar a que acabe para volver a crear otro.
+* Un patrocinador podrá crear tantos torneos como desee siempre y cuando no coincida ninguna de sus fecha entre fecha de inscripción y fecha final. Podrá establecer un premio. Un jugador solamente podrá crear un torneo y sin premio, tendrá que esperar a que acabe para volver a crear otro.
 
 ***
 
 ### Partido
 
-* Cada partido del torneo tendrá una fecha 
+* Cada partido del torneo tendrá una fecha, un grupo local, un grupo visitante, puntuación del grupo local y puntuación del grupo visitante.
+
+* El creador del torneo será el responsable de modificar en tiempo real la puntuación del partido. También de decidir cuando el partido a finalizado. Si en 2 hora el creador no ha finalizado el torneo entonces el sistema dará por finalizado el partido.
+
+* Cada partido tiene asociado un ranking del partido. Al terminar el partido se almacenaran los resultados del partido. El grupo ganador, el equipo perdedor y el resultado de cada uno.
+
