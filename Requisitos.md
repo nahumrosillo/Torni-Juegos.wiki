@@ -12,4 +12,10 @@
 
 * Dado un juego, cualquier jugador y cualquier patrocinador podrá crear torneos siempre y cuando no existan más de 100 torneos. Solo los patrocinadores podrá crear torneos con premios al ganador.
 
-* 
+* Si el usuario (jugador o patrocinador) decide crear un torneo. Tendrá que establecer una serie de parámetros:
+
+ * **Fecha de inscripción**: fecha inicial para inscribirse al torneo.
+ * **Fecha inicio**: Comienza el torneo, es la fecha inicial del primer partido.
+ * **Fecha fin**: Finaliza el torneo, es la fecha del ultimo partido.
+ * **Numero mínimo de participantes**: numero de jugadores mínimo que van a participar. Tiene que ser mayor o igual que 2.
+ * **Número máximo de participantes**: número de jugadores máximo que pueden participar. Tiene que ser un numero par para evitar que algún jugador quede fuera.
