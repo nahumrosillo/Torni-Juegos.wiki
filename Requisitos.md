@@ -1,5 +1,17 @@
 # Requisitos
 
+### Usuario
+
+* Superadministrador: Solo habrá uno y será quien pueda dar de alta y de baja a los administradores.
+
+* Administrador: Son los encargados de gestionar a los patrocinadores. Y gestionar juegos.
+
+* Patrocinador: Encargados de gestionar torneos con premio dentro de cada juego.
+
+* Jugador: Se inscriben en torneos para jugar, o bien, pueden crear sus propios torneos.
+
+***
+
 ### Juego
 
 * Para crear torneos es necesario que antes exista el juego en la aplicación. Solo el superadministrador y los administradores podrán añadir juegos a la aplicación. Si un juego ya existe, entonces no se añade. Pueden almacenarse como máximo 10 juegos diferentes.
@@ -34,6 +46,8 @@
 * Una vez creado un torneo no será posible modificar ningún parámetro del torneo.
 
 * Un patrocinador podrá crear tantos torneos como desee siempre y cuando no coincida ninguna de sus fecha entre fecha de inscripción y fecha final. Podrá establecer un premio. Un jugador solamente podrá crear un torneo y sin premio, tendrá que esperar a que acabe para volver a crear otro.
+
+* En un torneo solamente podrá participar jugadores, el creador del torneo no podrá participar en su propio torneo pero si en otros.
 
 ***
 
