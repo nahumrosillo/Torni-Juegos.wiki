@@ -11,6 +11,6 @@
   2. EL usuario instroduce su Nick y su contraseña.
   3. El sistema comprueba los datos introducidos por el usuario y muestra mensaje por pantalla.
 
-**Extensiones:**
+**Extensiones:** 
   3.a. Datos incorrectos
       1. Los datos introducidos son incorrectos, vuelve al paso 1.
