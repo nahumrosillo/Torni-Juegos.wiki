@@ -6,10 +6,10 @@
 
 **Postcondiciones:** - El usuario quedará validado en el sistema.
 
-**Escenarios:**
-  1. El sistema da la opcion de introducir el Nick y Contraseña del usuario.
-  2. EL usuario instroduce su Nick y su contraseña.
-  3. El sistema comprueba los datos introducidos por el usuario y muestra mensaje por pantalla.
+### Escenarios:
+* 1. El sistema da la opcion de introducir el Nick y Contraseña del usuario.
+* 2. EL usuario instroduce su Nick y su contraseña.
+* 3. El sistema comprueba los datos introducidos por el usuario y muestra mensaje por pantalla.
 
 ### Extensiones:  
 * 3.a. Datos incorrectos.
