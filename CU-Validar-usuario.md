@@ -17,3 +17,6 @@
 ### Extensiones:  
 * 3.a. Datos incorrectos.
  * 1. Los datos introducidos son incorrectos, vuelve al paso 1.
+
+### Frecuancia: 
+* Constantemente
