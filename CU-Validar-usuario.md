@@ -1,10 +1,13 @@
 #Caso de Uso: Validar Usuario
 
-**Actores:** Usuarios
+###Actores: 
+* Usuarios
  
-**Precondiciones:** - El usuario tiene que existir en el sistema.
+###Precondiciones:
+* El usuario tiene que existir en el sistema.
 
-**Postcondiciones:** - El usuario quedará validado en el sistema.
+###Postcondiciones:
+* El usuario quedará validado en el sistema.
 
 ### Escenarios:
 * 1. El sistema da la opcion de introducir el Nick y Contraseña del usuario.
