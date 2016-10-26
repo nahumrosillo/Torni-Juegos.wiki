@@ -14,6 +14,8 @@
 
 * Tienen un nick, nombre, dni, una contraseña, fecha de nacimiento y un sexo.
 
+* Un usuario podrá tener mas de un rol asignado. Incluso todos.
+
 ***
 
 ### Login
