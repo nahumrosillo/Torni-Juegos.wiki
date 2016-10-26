@@ -14,6 +14,11 @@ Esta página aún está por ser diseñada correctamente. De momento está lo imp
 
 ***
 
+### Diagrama de C.U. del Patrocinador
+![DCU Patrocinador](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/DCU%20Patrocinador.png)
+
+***
+
 ### Diagrama de C.U. de Jugador
 ![DCU Jugador](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/DCU%20Jugador.png)
 
