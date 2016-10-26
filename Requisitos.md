@@ -12,9 +12,7 @@
 
 * **Grupo**: Grupo de jugadores que previamente se formará, y después se inscribirán en el torneo.
 
-* Tienen un nick, nombre, dni, fecha de nacimiento y un sexo.
-
-* Un usuario podrá tener mas de un rol asignado. Incluso todos.
+* Tienen un nick, nombre, dni, una contraseña, fecha de nacimiento y un sexo.
 
 ***
 
