@@ -12,8 +12,8 @@
 * El usuario dejará de ser Administrador.
 
 ### Escenarios:
-* 1. El sistema da la opcion de introducir el NICK del usuario.
-* 2. EL SuperAdministrador introduce el NICK del usuario.
+* 1. El sistema da la opción de introducir el NICK del usuario.
+* 2. El SuperAdministrador introduce el NICK del usuario.
 * 3. El sistema comprueba que el NICK existe.
 * 4. El sistema comprueba que el usuario es Administrador y elimina al usuario de Administrador del sistema.
 
