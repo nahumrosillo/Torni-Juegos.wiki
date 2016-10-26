@@ -1,9 +1,9 @@
 # Lista de Casos de Usos
 ## Usuarios
 * [[CU Validar Usuario]]
-* [[CU Registrar Usuario]]
+* [[CU Registrar Jugador]]
 
-## SuperAdministrador
+## Superadministrador
 * [[CU Alta Administrador]]
 * [[CU Baja Administrador]]
 
