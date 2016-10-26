@@ -16,7 +16,9 @@
 
 * Un usuario podrá tener mas de un rol asignado. Incluso todos.
 
-* Por defecto existira el superadministrador de Nick: superadmin y contraseña: superadmin. Solo uno en el sistema.
+* Cuando un nuevo usuario se registra tendrá el rol de Jugador.
+
+* Por defecto existirá el superadministrador de Nick: superadmin y contraseña: superadmin. Solo uno en el sistema.
 
 ***
 
