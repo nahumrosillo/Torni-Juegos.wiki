@@ -25,6 +25,8 @@
 
 * Si un usuario es cambiado de rol, entonces pierde el rol que tenía previamente. Por ejemplo, un administrador podrá cambiar el rol de un Jugador a Patrocinador, perdiendo el rol como Jugador.
 
+***
+
 ### Juego
 
 * Para crear torneos es necesario que antes exista el juego en la aplicación. Solo el superadministrador y los administradores podrán añadir juegos a la aplicación. Si un juego ya existe, entonces no se añade. Pueden almacenarse como máximo 10 juegos diferentes.
