@@ -1,4 +1,4 @@
-#Caso de Uso: Validar Usuario
+#Caso de Uso: Registrar Jugador
 
 ###Actores: 
 * Invitado
