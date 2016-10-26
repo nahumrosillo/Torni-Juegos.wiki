@@ -14,14 +14,14 @@
 ### Escenarios:
 * 1. El sistema da la opcion de introducir el NICK del usuario.
 * 2. EL SuperAdministrador introduce el NICK del usuario.
-* 3. El sistema comprueba que el NICK existe y además no es Administrador.
-* 4. El sistema registra al usuario como un nuevo Administrador del sistema.
+* 3. El sistema comprueba que el NICK existe.
+* 4. El sistema comprueba que el usuario no es Administrador y registra al usuario como un nuevo Administrador del sistema.
 
 ### Extensiones:  
 * 3.a. NICK no existente.
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
-* 3.b. El usuario ya es Administrador
- * 1. El sistema dará un mensaje de error y finaliza el CU.
+* 4.a. El usuario ya es Administrador.
+ * 1. El sistema dará un mensaje de error.
 
 ### Frecuencia: 
-* Casi diario.
+* Baja.
