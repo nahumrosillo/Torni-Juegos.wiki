@@ -18,6 +18,13 @@
 
 ***
 
+### Login
+* Para acceder a cualquier parte del software, es necesario que el usuario se registre previamente, o se logee en el sistema.
+
+* Si el usuario no existe entonces podrá registrarse en el sistema. Al finalizar el registro el usuario tendrá el rol de Jugador.
+
+* Si un usuario es cambiado de rol, entonces pierde el rol que tenía previamente. Por ejemplo, un administrador podrá cambiar el rol de un Jugador a Patrocinador, perdiendo el rol como Jugador.
+
 ### Juego
 
 * Para crear torneos es necesario que antes exista el juego en la aplicación. Solo el superadministrador y los administradores podrán añadir juegos a la aplicación. Si un juego ya existe, entonces no se añade. Pueden almacenarse como máximo 10 juegos diferentes.
