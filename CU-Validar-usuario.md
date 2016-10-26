@@ -11,7 +11,7 @@
 
 ### Escenarios:
 * 1. El sistema da la opcion de introducir el Nick y Contraseña del usuario.
-* 2. EL usuario instroduce su Nick y su contraseña.
+* 2. El usuario instroduce su Nick y su contraseña.
 * 3. El sistema comprueba los datos introducidos por el usuario y muestra mensaje por pantalla.
 
 ### Extensiones:  
