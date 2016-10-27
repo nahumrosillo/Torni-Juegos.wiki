@@ -6,9 +6,16 @@
  * Modificado: Cada usuario solo puede tener un rol.
 
 * Casos de Uso finalizados correctamente:
+**Orrequia:**
  * Registrar Administrador
  * Registrar Patrocinador
  * Registrar Jugador
  * Borrar Administrador
  * Borrar Patrocinador
  * Borrar Jugador
+ * Crear juego
+**Nahum:**
+ * Modificar datos personales
+
+**David:**
+
