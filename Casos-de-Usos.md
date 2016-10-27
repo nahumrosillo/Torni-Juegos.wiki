@@ -1,7 +1,10 @@
 # Lista de Casos de Usos
-## Usuarios
-* [[CU Validar Usuario]]
+
+## Invitado
 * [[CU Registrar Jugador]]
+
+## Usuario
+* [[CU Validar Usuario]]
 * [[CU Modificar Datos Personales]]
 * [[CU Consultar juegos]]
 * [[CU Consultar partidos]]
