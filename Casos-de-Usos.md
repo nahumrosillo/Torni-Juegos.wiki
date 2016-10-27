@@ -27,13 +27,13 @@
 * [[CU Eliminar juego]]
 
 ## Patrocinador
-* [[CU Finalizar torneo]]
 * [[CU Crear torneo]]
+* [[CU Finalizar torneo]]
 * [[CU Crear partida]]
-* [[CU Descalificar grupo]]
 * [[CU Iniciar partida]]
 * [[CU Actualizar partida]]
 * [[CU Finalizar partida]]
+* [[CU Descalificar grupo]]
 
 
 ## Jugador
