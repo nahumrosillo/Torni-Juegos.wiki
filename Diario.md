@@ -15,10 +15,10 @@
  * Borrar Patrocinador
  * Borrar Jugador
  * Crear juego
-* **Nahum:**
+* **Nahum:** :
  * Modificar datos personales
  * Mostrar Juegos
 
-* **David:**
+* **David:** :
 
 ***
