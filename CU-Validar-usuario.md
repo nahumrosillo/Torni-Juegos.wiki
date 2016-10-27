@@ -1,12 +1,12 @@
 #Caso de Uso: Validar Usuario
 
-###Actores: 
+### Actores: 
 * Usuarios
  
-###Precondiciones:
+### Precondiciones:
 * El usuario tiene que existir en el sistema.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario quedará validado en el sistema.
 
 ### Escenarios:
