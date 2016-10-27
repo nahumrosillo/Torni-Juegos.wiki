@@ -3,3 +3,4 @@ Casos de Uso finalizados correctamente:
 * Registrar Patrocinador
 * Registrar Jugador
 * Borrar Administrador
+* Borrar Patrocinador
