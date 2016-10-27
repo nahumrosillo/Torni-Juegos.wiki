@@ -8,7 +8,7 @@
 ### Postcondiciones:
 * El invitado quedará registrado en el sistema tomando el rol de Jugador.
 
-### Escenarios:
+### Escenario Principal:
 * 1. El usuario introduce el Dni, el nombre, el sexo, el nick, una contraseña y un "repetir contraseña" y le da al botón Registrar Jugador.
 * 2. El sistema comprueba que el campo DNI es correcto.
 * 3. El sistema comprueba que el campo NICK no existe en el sistema.
@@ -16,11 +16,11 @@
 * 5. El sistema registra al usuario en el sistema como Jugador.
 
 ### Extensiones:  
-* 2.a. DNI Incorrecto.
+* 2a. DNI Incorrecto.
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
-* 3.a. NICK Existente.
+* 3a. NICK Existente.
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
-* 4.a. Las contraseñas no coinciden.
+* 4a. Las contraseñas no coinciden.
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
 ### Frecuencia: 
 * Casi diario.
