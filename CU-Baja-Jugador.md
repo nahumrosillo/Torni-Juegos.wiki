@@ -1,18 +1,18 @@
 #Caso de Uso: Baja Jugador
 
-###Actores: 
+### Actores: 
 * SuperAdministrador
  
-###Precondiciones:
+### Precondiciones:
 * El SuperAdministrador está validado en el sistema.
 * El usuario al que vamos a quitarle privilegios de Jugador existe.
 * El usuario es Jugador.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario dejará de ser Jugador.
 
 ### Escenarios:
-* 1. El sistema da la opcion de introducir el NICK del usuario.
+* 1. El sistema da la opción de introducir el NICK del usuario.
 * 2. EL SuperAdministrador introduce el NICK del usuario.
 * 3. El sistema comprueba que el NICK existe.
 * 4. El sistema comprueba que el usuario es Jugador y elimina al usuario como Jugador del sistema.
