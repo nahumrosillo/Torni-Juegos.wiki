@@ -16,6 +16,7 @@
  * Crear juego
 * **Nahum:**
  * Modificar datos personales
+ * Mostrar Juegos
 
 * **David:**
 
