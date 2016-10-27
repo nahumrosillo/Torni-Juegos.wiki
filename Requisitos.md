@@ -11,13 +11,11 @@
 
  * **Jugador**: Se inscriben en torneos para jugar.
 
- * **Grupo**: Grupo de jugadores que previamente se formará, y después se inscribirán en el torneo.
-
 * Tienen un nick, nombre, dni, contraseña, fecha de nacimiento y un sexo.
 
-* Un usuario podrá tener mas de un rol asignado. Incluso todos.
+* Un usuario solamente podrá tener un rol. Solamente pondrá consultar juegos, torneos y partidos.
 
-* Cuando un nuevo usuario se registra tendrá el rol de Jugador.
+* Cuando un nuevo usuario se registra, el superadministrador tendrá que darle de alta como Jugador, Patrocinador o Administrador.
 
 * Por defecto existirá el superadministrador de Nick: superadmin y contraseña: superadmin. Solo uno en el sistema.
 
@@ -44,14 +42,14 @@
 
 * Dado un juego, cualquier patrocinador podrá crear torneos siempre y cuando no existan más de 100 torneos. Podrán tener premios o no.
 
-* Si patrocinador decide crear un torneo. Tendrá que establecer una serie de parámetros:
+* Si patrocinador decide crear un torneo. Todos los campos son obligatorios. Es decir, hay que introducir todas las fechas. Tendrá que establecer una serie de parámetros:
 
  * **Fecha inicio de inscripción**: fecha inicial para inscribirse al torneo.
  * **Fecha fin de inscripción**: termina el periodo de inscripción.
  * **Fecha inicio**: Comienza el torneo, es la fecha inicial del primer partido.
  * **Fecha fin**: Finaliza el torneo, es la fecha del ultimo partido.
- * **Numero de grupos**: Equipos que van a participar. Mínimo 2 grupos.
- * **Numero de jugadores por grupo**: Jugadores necesarios en el equipo.
+ * **Numero de equipos**: Equipos que van a participar. Mínimo 2 grupos.
+ * **Numero de jugadores por equipo**: Jugadores necesarios en el equipo.
  * **Premio**: premio en metálico para el grupo ganador.
 
 * El patrocinador del torneo, podrá establecer la fecha de los partidos o bien dejar al sistema para que lo decida.
@@ -74,7 +72,7 @@
 
 * Cada partido del torneo tendrá una fecha, un grupo local, un grupo visitante, puntuación del grupo local y puntuación del grupo visitante.
 
-* El creador del torneo será el responsable de modificar en tiempo real la puntuación del partido. También de decidir cuando el partido a finalizado. Si en 2 horas el creador no ha finalizado el torneo entonces el sistema dará por finalizado el partido.
+* El creador del torneo será el responsable de modificar en tiempo real la puntuación del partido. También de decidir cuando el partido a finalizado.
 
 * Cada partido tiene asociado un ranking del partido. Al terminar el partido se almacenaran los resultados del partido. El grupo ganador, el equipo perdedor y el resultado de cada uno.
 
