@@ -10,10 +10,16 @@
 * El usuario podrá visualizar los juegos que hay en el sistema.
 
 ## Punto de extensión:
- * P.E: verJuego. 
+ * verJuego en 2a.
 
-### Escenarios:
+### Escenario Principal:
 * 1. El sistema muestra los juegos que existen.
+* 2. El usuario visualiza los juegos y no selecciona ningún juego concreto.
+
+### Extensiones:
+* 2a El usuario selecciona un juego concreto.
+ * 1. El usuario desea consultar un juego de la lista.
+ * 2. El usuario selecciona un juego de la lista (verJuego).
 
 ### Frecuencia: 
 * Casi diario.
