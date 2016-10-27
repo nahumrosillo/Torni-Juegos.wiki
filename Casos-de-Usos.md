@@ -1,12 +1,12 @@
 # Lista de Casos de Usos
 
 ## Invitado
-* [[CU Registrar Jugador]]
+* [[CU Registrar Jugador]] :+1: 
 
 ## Usuario
-* [[CU Validar Usuario]]
-* [[CU Modificar Datos Personales]]
-* [[CU Mostrar juegos]]
+* [[CU Validar Usuario]] :+1: 
+* [[CU Modificar Datos Personales]] :+1:
+* [[CU Mostrar juegos]] :-1: 
 * [[CU Consultar juego]]
 * [[CU Mostrar partidos]]
 * [[CU Consultar partido]]
