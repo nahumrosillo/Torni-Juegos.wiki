@@ -3,11 +3,14 @@
 ###Actores: 
 * Usuario.
  
-###Precondiciones:
+### Precondiciones:
 * El usuario está validado en el sistema.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario podrá visualizar los juegos que hay en el sistema.
+
+## Punto de extensión:
+ * P.E: verJuego. 
 
 ### Escenarios:
 * 1. El sistema muestra los juegos que existen.
