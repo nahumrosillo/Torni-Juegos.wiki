@@ -5,6 +5,7 @@
  
 ###Precondiciones:
 * El usuario está validado en el sistema.
+* El usuario está dentro de un torneo.
 
 ###Postcondiciones:
 * El usuario podrá visualizar los partidos que hay en el sistema.
