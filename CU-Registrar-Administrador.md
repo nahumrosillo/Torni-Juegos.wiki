@@ -10,7 +10,7 @@
 
 ### Escenarios:
 * 1. El sistema da la opción de introducir dni, nombre, sexo, nick, contraseña, repetir contraseña...
-* 2. El administrador introduce todos los datos y le da a Registrar Administrador.
+* 2. El SuperAdministrador introduce todos los datos y le da a Registrar Administrador.
 * 3. El sistema comprueba que el campo DNI es correcto.
 * 4. El sistema comprueba que el campo NICK no existe en el sistema.
 * 5. El sistema comprueba que el valor del campo contraseña y repetir contraseña coinciden.
