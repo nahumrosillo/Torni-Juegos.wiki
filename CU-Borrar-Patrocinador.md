@@ -1,21 +1,20 @@
-#Caso de Uso: Baja Patrocinador
+#Caso de Uso: Borrar Administrador
 
 ### Actores: 
 * Administrador
  
 ### Precondiciones:
 * El Administrador está validado en el sistema.
-* El usuario al que vamos a quitarle privilegios de Patrocinador existe.
-* El usuario es Patrocinador.
+* El patrocinador que vamos a borrar del sistema existe.
 
 ### Postcondiciones:
-* El usuario dejará de ser Patrocinador.
+* El patrocinador dejará de existir en el sistema.
 
 ### Escenarios:
-* 1. El sistema da la opción de introducir el NICK del usuario.
-* 2. EL Administrador introduce el NICK del usuario.
+* 1. El sistema da la opción de introducir el NICK del Patrocinador.
+* 2. El Administrador introduce el NICK del Patrocinador.
 * 3. El sistema comprueba que el NICK existe.
-* 4. El sistema comprueba que el usuario es Patrocinador y elimina al usuario de Patrocinador del sistema.
+* 4. El sistema comprueba que es un Patrocinador y elimina al Patrocinador del sistema.
 
 ### Extensiones:  
 * 3.a. NICK no existente.
