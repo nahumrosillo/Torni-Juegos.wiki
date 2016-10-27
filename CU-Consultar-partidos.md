@@ -1,13 +1,13 @@
 #Caso de Uso: Consultar partidos
 
-###Actores: 
+### Actores: 
 * Usuario
  
-###Precondiciones:
+### Precondiciones:
 * El usuario está validado en el sistema.
 * El usuario está dentro de un torneo.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario podrá visualizar los partidos que hay en el sistema.
 
 ### Escenarios:
