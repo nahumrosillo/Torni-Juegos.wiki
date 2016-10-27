@@ -12,7 +12,7 @@
 ### Escenarios:
 * 1. El sistema da la opcion de introducir el Nick y Contraseña del usuario.
 * 2. El usuario instroduce su Nick y su contraseña.
-* 3. El sistema comprueba los datos introducidos por el usuario y muestra mensaje por pantalla.
+* 3. El sistema comprueba que los datos introducidos por el usuario son correctos y muestra un mensaje por pantalla: "Usuario Validado".
 
 ### Extensiones:  
 * 3.a. Datos incorrectos.
