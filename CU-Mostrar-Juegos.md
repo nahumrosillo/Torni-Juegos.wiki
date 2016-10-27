@@ -1,12 +1,12 @@
-#Caso de Uso: Consultar Juegos
+#Caso de Uso: Mostrar Juegos
 
-### Actores: 
-* Usuario
+###Actores: 
+* Usuario.
  
-### Precondiciones:
+###Precondiciones:
 * El usuario está validado en el sistema.
 
-### Postcondiciones:
+###Postcondiciones:
 * El usuario podrá visualizar los juegos que hay en el sistema.
 
 ### Escenarios:
