@@ -1,4 +1,4 @@
-#Caso de Uso: Consultar torneos
+#Caso de Uso: Consultar torneo
 
 ### Actores: 
 * Usuario
