@@ -15,3 +15,7 @@
 ## Administrador
 * [[CU Alta Patrocinador]]
 * [[CU Baja Patrocinador]]
+
+## Jugador
+* [[CU Crear grupo]]
+* [[CU Disolver grupo]]
