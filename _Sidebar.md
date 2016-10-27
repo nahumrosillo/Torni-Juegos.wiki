@@ -5,3 +5,4 @@
    * [[Diagramas de Caso de Uso]]
    * [[Casos de Usos]]
    * [[Modelo Conceptual]]
+ * [[Diario]]
