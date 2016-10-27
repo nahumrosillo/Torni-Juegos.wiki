@@ -1,11 +1,11 @@
 #Caso de Uso: Registrar Jugador
 
-###Actores: 
+### Actores: 
 * Invitado
  
-###Precondiciones:
+### Precondiciones:
 
-###Postcondiciones:
+### Postcondiciones:
 * El invitado quedará registrado en el sistema tomando el rol de Jugador.
 
 ### Escenarios:
