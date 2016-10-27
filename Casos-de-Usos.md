@@ -10,13 +10,14 @@
 * [[CU Consultar juego]]
 * [[CU Mostrar partidos]]
 * [[CU Consultar partido]]
-* [[CU Mostrar Torneos]]
+* [[CU Mostrar torneos]]
 * [[CU Consultar torneo]]
 * [[CU Consultar ranking torneo]]
 
 ## Superadministrador
 * [[CU Registrar Administrador]]
 * [[CU Borrar Administrador]]
+* [[CU Borrar Jugador]]
 
 ## Administrador
 * [[CU Registrar Patrocinador]]
