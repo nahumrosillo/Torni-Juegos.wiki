@@ -9,7 +9,7 @@
 ### Postcondiciones:
 * El usuario podrá visualizar los juegos que hay en el sistema.
 
-## Punto de extensión:
+### Punto de extensión:
  * verJuego en 2a.
 
 ### Escenario Principal:
