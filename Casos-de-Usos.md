@@ -17,6 +17,11 @@
 ## Administrador
 * [[CU Alta Patrocinador]]
 * [[CU Baja Patrocinador]]
+* [[CU Alta Jugador]]
+* [[CU Baja Jugador]]
+* [[CU Crear juego]]
+* [[CU Modificar juego]]
+* [[CU Eliminar juego]]
 
 ## Patrocinador
 * [[CU Finalizar torneo]]
