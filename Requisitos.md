@@ -28,8 +28,6 @@
 
 * Si el usuario no existe entonces podrá registrarse en el sistema. Al finalizar el registro el usuario tendrá el rol de Jugador.
 
-* Si un usuario es cambiado de rol, entonces pierde el rol que tenía previamente. Por ejemplo, un administrador podrá cambiar el rol de un Jugador a Patrocinador, perdiendo el rol como Jugador.
-
 ***
 
 ### Juego
