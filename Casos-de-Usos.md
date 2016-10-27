@@ -2,6 +2,11 @@
 ## Usuarios
 * [[CU Validar Usuario]]
 * [[CU Registrar Jugador]]
+* [[CU Modificar Usuario]]
+* [[CU Consultar juegos]]
+* [[CU Consultar partidos]]
+* [[CU Consultar torneos]]
+* [[CU Consultar ranking]]
 
 ## Superadministrador
 * [[CU Alta Administrador]]
