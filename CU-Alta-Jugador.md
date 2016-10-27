@@ -1,18 +1,18 @@
 #Caso de Uso: Alta Jugador
 
-###Actores: 
+### Actores: 
 * SuperAdministrador
  
-###Precondiciones:
+### Precondiciones:
 * El SuperAdministrador está validado en el sistema.
 * El usuario al que vamos a darle privilegios de Jugador existe.
 * El usuario no es Jugador.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario tendrá el rol de Jugador.
 
 ### Escenarios:
-* 1. El sistema da la opcion de introducir el NICK del usuario.
+* 1. El sistema da la opción de introducir el NICK del usuario.
 * 2. EL SuperAdministrador introduce el NICK del usuario.
 * 3. El sistema comprueba que el NICK existe.
 * 4. El sistema comprueba que el usuario no es Jugador y registra al usuario como un nuevo Jugador del sistema.
