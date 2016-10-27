@@ -2,15 +2,16 @@
 
 ### Usuario
 
-* **Superadministrador**: Solo habrá uno y será quien pueda dar de alta y de baja a los administradores.
+* **Usuario**: Un usuario es cualquier persona registrada en el sistema con cualquiera de los siguientes roles:
+ * **Superadministrador**: Solo habrá uno y será quien pueda dar de alta y de baja a los administradores.
 
-* **Administrador**: Son los encargados de gestionar a los patrocinadores. Y gestionar juegos.
+ * **Administrador**: Son los encargados de gestionar a los patrocinadores. Y gestionar juegos.
 
-* **Patrocinador**: Encargados de gestionar torneos con premio dentro de cada juego.
+ * **Patrocinador**: Encargados de gestionar torneos con premio dentro de cada juego.
 
-* **Jugador**: Se inscriben en torneos para jugar.
+ * **Jugador**: Se inscriben en torneos para jugar.
 
-* **Grupo**: Grupo de jugadores que previamente se formará, y después se inscribirán en el torneo.
+ * **Grupo**: Grupo de jugadores que previamente se formará, y después se inscribirán en el torneo.
 
 * Tienen un nick, nombre, dni, contraseña, fecha de nacimiento y un sexo.
 
