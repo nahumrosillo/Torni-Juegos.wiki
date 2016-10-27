@@ -23,6 +23,7 @@
 * [[CU Descalificar grupo]]
 * [[CU Iniciar partida]]
 * [[CU Actualizar partida]]
+* [[CU Finalizar partida]]
 
 
 ## Jugador
