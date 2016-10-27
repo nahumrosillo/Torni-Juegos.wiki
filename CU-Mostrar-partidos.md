@@ -1,4 +1,4 @@
-#Caso de Uso: Consultar partido
+#Caso de Uso: Mostrar partidos
 
 ### Actores: 
 * Usuario
