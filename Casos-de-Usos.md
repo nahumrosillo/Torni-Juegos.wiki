@@ -11,6 +11,8 @@
 ## Superadministrador
 * [[CU Alta Administrador]]
 * [[CU Baja Administrador]]
+* [[CU Alta Jugador]]
+* [[CU Baja Jugador]]
 
 ## Administrador
 * [[CU Alta Patrocinador]]
