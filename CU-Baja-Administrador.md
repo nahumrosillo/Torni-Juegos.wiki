@@ -1,14 +1,14 @@
 #Caso de Uso: Baja Administrador
 
-###Actores: 
+### Actores: 
 * SuperAdministrador
  
-###Precondiciones:
+### Precondiciones:
 * El SuperAdministrador está validado en el sistema.
 * El usuario al que vamos a quitarle privilegios de Administrador existe.
 * El usuario es Administrador.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario dejará de ser Administrador.
 
 ### Escenarios:
