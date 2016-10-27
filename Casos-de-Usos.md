@@ -16,6 +16,15 @@
 * [[CU Alta Patrocinador]]
 * [[CU Baja Patrocinador]]
 
+## Patrocinador
+* [[CU Finalizar torneo]]
+* [[CU Crear torneo]]
+* [[CU Crear partida]]
+* [[CU Descalificar grupo]]
+* [[CU Iniciar partida]]
+* [[CU Actualizar partida]]
+
+
 ## Jugador
 * [[CU Crear grupo]]
 * [[CU Disolver grupo]]
