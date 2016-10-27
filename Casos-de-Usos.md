@@ -34,7 +34,7 @@
 * [[CU Iniciar partida]]
 * [[CU Actualizar partida]]
 * [[CU Finalizar partida]]
-* [[CU Descalificar grupo]]
+* [[CU Descalificar equipo]]
 
 
 ## Jugador
