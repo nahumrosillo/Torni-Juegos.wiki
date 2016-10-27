@@ -1,21 +1,20 @@
-#Caso de Uso: Baja Administrador
+#Caso de Uso: Borrar Administrador
 
 ### Actores: 
 * SuperAdministrador
  
 ### Precondiciones:
 * El SuperAdministrador está validado en el sistema.
-* El usuario al que vamos a quitarle privilegios de Administrador existe.
-* El usuario es Administrador.
+* El administrador que vamos a borrar del sistema existe.
 
 ### Postcondiciones:
-* El usuario dejará de ser Administrador.
+* El administrador dejará de existir en el sistema.
 
 ### Escenarios:
-* 1. El sistema da la opción de introducir el NICK del usuario.
-* 2. El SuperAdministrador introduce el NICK del usuario.
+* 1. El sistema da la opción de introducir el NICK del Administrador.
+* 2. El SuperAdministrador introduce el NICK del Administrador.
 * 3. El sistema comprueba que el NICK existe.
-* 4. El sistema comprueba que el usuario es Administrador y elimina al usuario de Administrador del sistema.
+* 4. El sistema comprueba que es un Administrador y elimina al Administrador del sistema.
 
 ### Extensiones:  
 * 3.a. NICK no existente.
