@@ -1,13 +1,13 @@
 #Caso de Uso: Consultar Ranking
 
-###Actores: 
+### Actores: 
 * Usuario
  
-###Precondiciones:
+### Precondiciones:
 * El usuario está validado en el sistema.
 * El usuario está dentro de un torneo.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario podrá visualizar el ranking del torneo.
 
 ### Escenarios:
