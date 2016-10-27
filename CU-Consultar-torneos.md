@@ -1,12 +1,12 @@
 #Caso de Uso: Consultar torneos
 
-###Actores: 
+### Actores: 
 * Usuario
  
-###Precondiciones:
+### Precondiciones:
 * El usuario está validado en el sistema.
 
-###Postcondiciones:
+### Postcondiciones:
 * El usuario podrá visualizar los torneos que hay en el sistema.
 
 ### Escenarios:
