@@ -6,20 +6,22 @@
 ## Usuario
 * [[CU Validar Usuario]]
 * [[CU Modificar Datos Personales]]
+* [[CU Mostrar juegos]]
 * [[CU Consultar juego]]
-* [[CU Consultar partidos]]
-* [[CU Consultar torneos]]
-* [[CU Consultar ranking]]
+* [[CU Mostrar partidos]]
+* [[CU Consultar partido]]
+* [[CU Mostrar Torneos]]
+* [[CU Consultar torneo]]
+* [[CU Consultar ranking torneo]]
 
 ## Superadministrador
-* [[CU Alta Administrador]]
-* [[CU Baja Administrador]]
+* [[CU Registrar Administrador]]
+* [[CU Borrar Administrador]]
 
 ## Administrador
-* [[CU Alta Patrocinador]]
-* [[CU Baja Patrocinador]]
-* [[CU Alta Jugador]]
-* [[CU Baja Jugador]]
+* [[CU Registrar Patrocinador]]
+* [[CU Borrar Patrocinador]]
+* [[CU Borrar Jugador]]
 * [[CU Crear juego]]
 * [[CU Modificar juego]]
 * [[CU Eliminar juego]]
