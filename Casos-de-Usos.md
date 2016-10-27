@@ -6,7 +6,7 @@
 ## Usuario
 * [[CU Validar Usuario]]
 * [[CU Modificar Datos Personales]]
-* [[CU Consultar juegos]]
+* [[CU Consultar juego]]
 * [[CU Consultar partidos]]
 * [[CU Consultar torneos]]
 * [[CU Consultar ranking]]
