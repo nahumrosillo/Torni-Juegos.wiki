@@ -1,0 +1,16 @@
+#Caso de Uso: Consultar partidos
+
+###Actores: 
+* Usuario
+ 
+###Precondiciones:
+* El usuario está validado en el sistema.
+
+###Postcondiciones:
+* El usuario podrá visualizar los partidos que hay en el sistema.
+
+### Escenarios:
+* 1. El sistema muestra los partidos que existen.
+
+### Frecuencia: 
+* Casi diario.
