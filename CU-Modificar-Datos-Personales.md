@@ -1,12 +1,12 @@
 #Caso de Uso: Modificar Datos Personales
 
-###Actores: 
+### Actores: 
 * Usuario
  
-###Precondiciones:
+### Precondiciones:
 * El usuario tiene que estar validado en el sistema
 
-###Postcondiciones:
+### Postcondiciones:
 * Los datos personales del usuario quedarán modificados por el usuario.
 
 ### Escenarios:
