@@ -19,3 +19,10 @@
 ## Jugador
 * [[CU Crear grupo]]
 * [[CU Disolver grupo]]
+* [[CU Invitar al grupo]]
+* [[CU Aceptar invitación al grupo]]
+* [[CU Rechazar invitación al grupo]]
+* [[CU Inscribir en el torneo]]
+* [[CU Desinscribir en el torneo]]
+* [[CU Abandonar el torneo]]
+* [[CU Abandonar la partida]]
