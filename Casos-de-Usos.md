@@ -2,7 +2,7 @@
 ## Usuarios
 * [[CU Validar Usuario]]
 * [[CU Registrar Jugador]]
-* [[CU Modificar Usuario]]
+* [[CU Modificar Datos Personales]]
 * [[CU Consultar juegos]]
 * [[CU Consultar partidos]]
 * [[CU Consultar torneos]]
