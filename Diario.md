@@ -33,3 +33,6 @@
  * Consultar partido
  * Consultar torneo
  * Consultar ranking torneo
+
+* **Nahum:**
+ * (Orrequia): Consejo: Revisa el caso de uso Crear torneo
