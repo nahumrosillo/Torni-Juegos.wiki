@@ -5,7 +5,7 @@
  
 ### Precondiciones:
 * El SuperAdministrador está validado en el sistema.
-* El administrador que vamos a borrar del sistema existe.
+* El Administrador que vamos a borrar del sistema existe.
 
 ### Postcondiciones:
 * El administrador dejará de existir en el sistema.
