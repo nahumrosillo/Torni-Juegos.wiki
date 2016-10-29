@@ -13,7 +13,7 @@
 * El torneo se crea en el sistema.
 
 ### Escenarios:
-* 1. El sistema da la opción de introducir el nombre del torneo, fecha inicio de inscripción, fecha fin de inscripción, fecha inicio y fecha fin del torneo, número de equipos, número de jugadores por equipo, el premio y la fecha de los partidos.
+* 1. El sistema da la opción de introducir el nombre del torneo, fecha inicio de inscripción, fecha fin de inscripción, fecha inicio y fecha fin del torneo, número de equipos, número de jugadores por equipo y el premio.
 * 2. El Patrocinador introduce los datos del torneo y le da a Crear torneo.
 * 3. El sistema comprueba que el nombre del torneo no existe.
 * 4. El sistema comprueba que la fecha de inicio de inscripción es correcta.
@@ -22,8 +22,10 @@
 * 7. El sistema comprueba que la fecha de fin del torneo es correcta y es superior a la fecha de inicio del torneo.
 * 8. El sistema comprueba que el número de equipos es correcto.
 * 9. El sistema comprueba que el número de jugadores por equipo y el premio son correctos.
-* 10. El sistema comprueba que las fechas de los partidos son correcta y cada una superior a la anterior.
-* 11. El sistema registra el torneo en el sistema.
+* 10. El Patrocinador llama al caso de uso Crear partida.
+* 11. El sistema registra la partida en el torneo.
+* 12. El Patrocinador no quiere añadir mas partidas al torneo.
+* 13. El sistema registra el torneo en el sistema.
 
 ### Extensiones:  
 * 3.a. El nombre del torneo existe.
@@ -40,8 +42,8 @@
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
 * 9.a. El número de jugadores por equipo es incorrecto (inferior a 1) o el premio es nulo.
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
-* 10.a. Las fechas son incorrecta o están fuera del rango inicio-fin del torneo.
- * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
+* 12.a. El Patrocinador quiere añadir mas partidas.
+ * 1. El sistema vuelve al paso 10.
 
 ### Frecuencia: 
 * Alta.
