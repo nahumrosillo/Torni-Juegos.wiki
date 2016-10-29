@@ -21,5 +21,6 @@
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
 * 4a La fecha es anterior a la de hoy
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
+
 ### Frecuencia: 
 * Baja.
