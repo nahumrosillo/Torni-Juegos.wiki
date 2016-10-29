@@ -9,7 +9,7 @@
  * Consultar ranking torneo
 
 * **Nahum:**
- * (Orrequia): Consejo: Revisa el caso de uso Crear torneo
+ * El CU Crear Torneo tiene mucha miga. Orrequia lo ha descrito, pero tiene fallos. Me encargo yo de corregirlo en estos dias. De momento: CU Crear Torneo :-1: 
 
 ***
 ## 27 de Octubre
