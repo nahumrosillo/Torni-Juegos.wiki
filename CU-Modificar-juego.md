@@ -5,13 +5,13 @@
  
 ### Precondiciones:
 * El Administrador está validado en el sistema.
-* El juego a crear en el sistema existe.
+* El juego a modificar existe en el sistema.
 
 ### Postcondiciones:
 * El juego se modifica en el sistema.
 
 ### Escenarios:
-* 1. El sistema da la opción de introducir el nombre del juego.
+* 1. El sistema da la opción 
 * 2. EL Administrador introduce el nombre del juego.
 * 3. El sistema comprueba que el nombre existe.
 * 4. El sistema modifica el juego en el sistema.
