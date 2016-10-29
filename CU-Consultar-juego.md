@@ -1,4 +1,4 @@
-#Caso de Uso: Consultar Juego
+#Caso de Uso: Consultar juego
 
 ###Actores: 
 * Usuario.
