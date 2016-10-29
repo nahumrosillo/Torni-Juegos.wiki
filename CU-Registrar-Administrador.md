@@ -24,5 +24,6 @@
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
 * 5.a. Las contraseñas no coinciden.
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
+
 ### Frecuencia: 
 * Media-Baja.
