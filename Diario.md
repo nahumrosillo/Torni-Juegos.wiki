@@ -32,3 +32,6 @@
  * Consultar juego
  * Consultar partido
  * Consultar torneo
+
+* **Nahum:**
+ * (ORREQUIA) Te encargo extensión de Consultar torneo.
