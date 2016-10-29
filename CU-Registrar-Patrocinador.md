@@ -4,6 +4,7 @@
 * Administrador
  
 ### Precondiciones:
+* El Administrador tiene que estar validado en el sistema.
 
 ### Postcondiciones:
 * El invitado quedará registrado en el sistema tomando el rol de Patrocinador.
@@ -23,5 +24,6 @@
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
 * 5.a. Las contraseñas no coinciden.
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
+
 ### Frecuencia: 
 * Media-Baja.
