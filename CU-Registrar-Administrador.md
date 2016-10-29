@@ -4,6 +4,7 @@
 * SuperAdministrador
  
 ### Precondiciones:
+* El SuperAdministrador tiene que estar validado en el sistema.
 
 ### Postcondiciones:
 * El invitado quedará registrado en el sistema tomando el rol de Administrador.
