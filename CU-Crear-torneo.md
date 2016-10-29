@@ -45,7 +45,7 @@
 * 12.a. El Patrocinador quiere añadir mas partidas.
  * 1. El sistema vuelve al paso 10.
 * 1-12.a. El Patrocinador cancela la creación del torneo.
- * 1. El sistema muestra un mensaje y finaliza el caso de uso.
+ * 1. El sistema muestra un mensaje.
 
 ### Frecuencia: 
 * Alta.
