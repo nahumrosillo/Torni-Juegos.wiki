@@ -22,7 +22,7 @@
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
 * 4.a. Los equipos son incorrectos.
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
-* 1-2.a. El Patrocinador cancela la creación la partida
+* 1-2.a. El Patrocinador cancela la creación de la partida.
  * 1. El sistema muestra un mensaje.
 
 ### Frecuencia: 
