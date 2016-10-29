@@ -5,7 +5,7 @@
  
 ### Precondiciones:
 * El Administrador está validado en el sistema.
-* El juego a crear en el sistema existe.
+* El juego a eliminar existe en el sistema.
 
 ### Postcondiciones:
 * El juego se elimina del sistema.
@@ -21,4 +21,4 @@
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
 
 ### Frecuencia: 
-* Media-Baja.
+* Baja.
