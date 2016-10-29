@@ -1,5 +1,17 @@
-***
+## 29 de Octubre
 
+### Casos de Uso finalizados correctamente:
+
+* **Orrequia:**
+ * Consultar juego
+ * Consultar partido
+ * Consultar torneo
+ * Consultar ranking torneo
+
+* **Nahum:**
+ * (Orrequia): Consejo: Revisa el caso de uso Crear torneo
+
+***
 ## 27 de Octubre
 
 ### Actualizado los DCU por las correcciones del profesor:
@@ -23,16 +35,3 @@
  * Mostrar Juegos
 
 ***
-
-## 29 de Octubre
-
-### Casos de Uso finalizados correctamente:
-
-* **Orrequia:**
- * Consultar juego
- * Consultar partido
- * Consultar torneo
- * Consultar ranking torneo
-
-* **Nahum:**
- * (Orrequia): Consejo: Revisa el caso de uso Crear torneo
