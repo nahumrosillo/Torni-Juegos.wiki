@@ -23,3 +23,10 @@
  * Mostrar Juegos
 
 ***
+
+## 29 de Octubre
+
+### Casos de Uso finalizados correctamente:
+
+* **Orrequia:**
+ * Consultar juego
