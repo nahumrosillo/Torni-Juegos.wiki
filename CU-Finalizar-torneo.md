@@ -24,7 +24,7 @@
 * 4.a. Existe algún partido no finalizado.
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
 * 1-5.a. El Patrocinador le da a cancelar eliminación del torneo.
- * 1. EL sistema muestra un mensaje.
+ * 1. El sistema muestra un mensaje y vuelve al caso de uso anterior.
 
 ### Frecuencia: 
 * Alta.
