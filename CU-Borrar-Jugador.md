@@ -5,10 +5,10 @@
  
 ### Precondiciones:
 * El SuperAdministrador/Administrador está validado en el sistema.
-* El jugador del sistema existe.
+* El Jugador del sistema existe.
 
 ### Postcondiciones:
-* El jugador dejará de existir en el sistema
+* El jugador dejará de existir en el sistema.
 
 ### Escenarios:
 * 1. El sistema da la opción de introducir el NICK del jugador.
