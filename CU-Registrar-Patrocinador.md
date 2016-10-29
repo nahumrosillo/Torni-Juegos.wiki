@@ -26,4 +26,4 @@
  * 1. El sistema muestra un mensaje de error por pantalla y vuelve al paso 1, con este campo vacío.
 
 ### Frecuencia: 
-* Media-Baja.
+* Media.
