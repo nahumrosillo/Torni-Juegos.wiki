@@ -11,7 +11,7 @@
 * El usuario podrá visualizar los partidos que hay en el sistema.
 
 ### Escenarios:
-* 1. El sistema muestra los partidos que existen.
+* 1. El sistema muestra los partidos que existen junto con su estado y resultado.
 
 ### Frecuencia: 
 * Casi diario.
