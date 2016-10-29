@@ -30,3 +30,5 @@
 
 * **Orrequia:**
  * Consultar juego
+ * Consultar partido
+ * Consultar torneo
