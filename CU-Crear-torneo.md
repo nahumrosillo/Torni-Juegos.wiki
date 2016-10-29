@@ -24,7 +24,7 @@
 * 9. El sistema comprueba que el número de jugadores por equipo y el premio son correctos.
 * 10. El Patrocinador llama al caso de uso Crear partida.
 * 11. El sistema registra la partida en el torneo.
-* 12. El Patrocinador no quiere añadir mas partidas al torneo.
+* 12. El Patrocinador no quiere añadir mas partidas al torneo y le da a Crear torneo.
 * 13. El sistema registra el torneo en el sistema.
 
 ### Extensiones:  
@@ -44,6 +44,8 @@
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
 * 12.a. El Patrocinador quiere añadir mas partidas.
  * 1. El sistema vuelve al paso 10.
+* 1-12.a. El Patrocinador cancela la creación del torneo.
+ * 1. El sistema muestra un mensaje y finaliza el caso de uso.
 
 ### Frecuencia: 
 * Alta.
