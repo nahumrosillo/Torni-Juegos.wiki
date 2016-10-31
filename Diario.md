@@ -1,8 +1,9 @@
 # 31 de Octubre
 
-### Casos de Usos revisados:
 * **Nahum**:
- * Crear Torneo
+ * Crear Torneo : CU revisado.
+ * Añadido los diferentes estados de un partido en los Requisitos.
+
 
 
 ***
