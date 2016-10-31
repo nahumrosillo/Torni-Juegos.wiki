@@ -3,8 +3,10 @@
 * **Nahum**:
  * Crear Torneo : CU revisado.
  * Añadido los diferentes estados de un partido en los Requisitos.
+ * Detallado el CU Inscribir en el Torneo y CU Desinscribir en el Torneo.
 
-
+* **Orrequia**:
+ * Detallado el CU Crear partida, CU Iniciar partida, CU Actualizar partida y CU Finalizar partida.
 
 ***
 # 29 de Octubre
