@@ -70,7 +70,7 @@
 
 ### Partido
 
-* Cada partido del torneo tendrá una fecha, un grupo local, un grupo visitante, puntuación del grupo local y puntuación del grupo visitante.
+* Cada partido del torneo tendrá una fecha, un grupo local, un equipo visitante, puntuación del grupo local y puntuación del equipo visitante.
 
 * Cada partida podrá tener diferentes estados: No comenzado, en curso, finalizado, cancelado.
 
