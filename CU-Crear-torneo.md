@@ -24,7 +24,7 @@
 * 9. El sistema comprueba que el número de jugadores por equipo y el premio son correctos.
 * 10. El Patrocinador llama al caso de uso Crear partida.
 * 11. El sistema registra la partida en el torneo.
-* 12. El Patrocinador no quiere añadir mas partidas al torneo y le da a Crear torneo.
+* 12. El Patrocinador no quiere añadir mas partidas al torneo y le da a Terminar.
 * 13. El sistema registra el torneo en el sistema.
 
 ### Extensiones:  
