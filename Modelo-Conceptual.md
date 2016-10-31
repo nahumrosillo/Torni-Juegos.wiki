@@ -1,3 +1,6 @@
+### Diagrama de C.U. de Usuario e Invitado
+![Modelo Conceptual de Datos](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Modelo%20Conceptual%20de%20Datos.png)
+
 ### Restricciones del Modelo
 
 * Un equipo solamente puede ser Local o Visitante en un partido. 
