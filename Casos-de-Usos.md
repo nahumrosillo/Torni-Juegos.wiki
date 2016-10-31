@@ -34,8 +34,6 @@
 * [[CU Iniciar partida]]
 * [[CU Actualizar partida]]
 * [[CU Finalizar partida]]
-* [[CU Descalificar equipo]]
-
 
 ## Jugador
 * [[CU Inscribir en el torneo]]
