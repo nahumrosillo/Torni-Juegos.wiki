@@ -4,10 +4,11 @@
  * Crear Torneo : CU revisado.
  * Añadido los diferentes estados de un partido en los Requisitos.
  * Detallado el CU Inscribir en el Torneo y CU Desinscribir en el Torneo.
+ * Añadido las operaciones al Modelo Conceptual de Datos
 
 * **Orrequia**:
  * Detallado el CU Crear partida, CU Iniciar partida, CU Actualizar partida y CU Finalizar partida.
- * Realización del Modelo conceptual de datos.
+ * Realización del Modelo Conceptual de Datos.
 
 ***
 # 29 de Octubre
