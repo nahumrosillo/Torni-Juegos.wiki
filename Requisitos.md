@@ -72,7 +72,9 @@
 
 * Cada partido del torneo tendrá una fecha, un grupo local, un grupo visitante, puntuación del grupo local y puntuación del grupo visitante.
 
+* Cada partida podrá tener diferentes estados: No comenzado, en curso, finalizado, cancelado.
+
 * El creador del torneo será el responsable de modificar en tiempo real la puntuación del partido. También de decidir cuando el partido a finalizado.
 
-* Cada partido tiene asociado un ranking del partido. Al terminar el partido se almacenaran los resultados del partido. El grupo ganador, el equipo perdedor y el resultado de cada uno.
+* Al terminar el partido se almacenaran los resultados del partido. El grupo ganador, el equipo perdedor y el resultado de cada uno.
 
