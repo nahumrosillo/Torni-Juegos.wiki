@@ -7,6 +7,7 @@
 
 * **Orrequia**:
  * Detallado el CU Crear partida, CU Iniciar partida, CU Actualizar partida y CU Finalizar partida.
+ * Realización del Modelo conceptual de datos.
 
 ***
 # 29 de Octubre
