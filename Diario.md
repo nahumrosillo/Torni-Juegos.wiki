@@ -1,3 +1,11 @@
+# 31 de Octubre
+
+### Casos de Usos revisados:
+* **Nahum**:
+ * Crear Torneo
+
+
+***
 # 29 de Octubre
 
 ### Casos de Uso finalizados correctamente:
@@ -13,7 +21,7 @@
  * El CU Crear Torneo tiene mucha miga. Orrequia lo ha descrito, pero tiene fallos. Me encargo yo de corregirlo en estos dias. De momento: CU Crear Torneo :-1: 
 
 ***
-## 27 de Octubre
+# 27 de Octubre
 
 ### Actualizado los DCU por las correcciones del profesor:
  * Modificado: Desaparece el concepto de Grupo de Jugadores.
