@@ -28,7 +28,7 @@
 * [[CU Eliminar juego]]
 
 ## Patrocinador
-* [[CU Crear torneo]] :-1:
+* [[CU Crear torneo]] :+1:
 * [[CU Finalizar torneo]]
 * [[CU Crear partida]]
 * [[CU Iniciar partida]]
