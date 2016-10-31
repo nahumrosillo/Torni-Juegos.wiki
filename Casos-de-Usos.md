@@ -38,5 +38,3 @@
 ## Jugador
 * [[CU Inscribir en el torneo]]
 * [[CU Desinscribir en el torneo]]
-* [[CU Abandonar el torneo]]
-* [[CU Abandonar la partida]]
