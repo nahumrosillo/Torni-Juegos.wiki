@@ -18,7 +18,7 @@
 * 4. El sistema registra el juego en el sistema.
 
 ### Extensiones:  
-* 3.a. El nombre ya existe.
+* 3.a. El nombre ya existe o está vacío.
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
 * 4.a. La categoría no es correcta.
  * 1. El sistema dará un mensaje de error por pantalla y vuelve al paso 1.
