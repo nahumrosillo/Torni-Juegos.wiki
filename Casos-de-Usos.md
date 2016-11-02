@@ -15,9 +15,9 @@
 * [[CU Consultar ranking torneo]] :+1: 
 
 ## Superadministrador
-* [[CU Registrar Administrador]]
-* [[CU Borrar Administrador]]
-* [[CU Borrar Jugador]]
+* [[CU Registrar Administrador]] :+1:
+* [[CU Borrar Administrador]] :+1:
+* [[CU Borrar Jugador]] :+1:
 
 ## Administrador
 * [[CU Registrar Patrocinador]]
