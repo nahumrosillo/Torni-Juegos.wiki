@@ -7,12 +7,12 @@
 * [[CU Validar Usuario]] :+1: 
 * [[CU Modificar Datos Personales]] :+1:
 * [[CU Mostrar juegos]] :+1: 
-* [[CU Consultar juego]]
-* [[CU Mostrar partidos]]
-* [[CU Consultar partido]]
-* [[CU Mostrar torneos]]
-* [[CU Consultar torneo]]
-* [[CU Consultar ranking torneo]]
+* [[CU Consultar juego]] :+1: 
+* [[CU Mostrar partidos]] :+1: 
+* [[CU Consultar partido]] :+1: 
+* [[CU Mostrar torneos]] :+1: 
+* [[CU Consultar torneo]] :+1: 
+* [[CU Consultar ranking torneo]] :+1: 
 
 ## Superadministrador
 * [[CU Registrar Administrador]]
