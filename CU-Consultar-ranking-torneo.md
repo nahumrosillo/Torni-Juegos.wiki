@@ -10,7 +10,7 @@
 * El usuario podrá visualizar el ranking del torneo.
 
 ### Escenarios:
-* 1. El sistema muestra un listado con el resultado del torneo con los campos Nombre, Victorias y Derrotas.
+* 1. El sistema muestra un listado con el resultado del torneo con los campos Nombre del Equipo, Victorias y Derrotas. Estará ordenado por el número de victorias.
 
 ### Frecuencia: 
 * Alta.
