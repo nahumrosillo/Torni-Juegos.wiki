@@ -1,3 +1,8 @@
+# 2 de Noviembre
+* **Nahum**:
+ * Revisado algunos casos de usos escritos por Orrequia. Indicado con :+1: 
+ * Falta añadir un escenario en aquellos Casos de Uso que lo requieran. Es la opción de Cancelar en algun punto de cada Caso de Uso.
+
 # 31 de Octubre
 
 * **Nahum**:
