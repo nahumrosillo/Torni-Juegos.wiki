@@ -10,7 +10,7 @@
 * El usuario visualizará el partido que desea del sistema.
 
 ### Escenario Principal:
-* 1. El sistema muestra la fecha del partido, el grupo local con su puntuación, el grupo visitante con su puntuación y el estado en que está el partido, finalizado, en curso, cancelado o sin empezar.
+* 1. El sistema muestra la fecha del partido, el grupo local con su puntuación, el grupo visitante con su puntuación y el estado dell partido: finalizado, en curso, cancelado o sin empezar.
 
 ### Frecuencia: 
 * Casi Diario.
