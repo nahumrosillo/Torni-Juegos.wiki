@@ -20,9 +20,9 @@
 * [[CU Borrar Jugador]] :+1:
 
 ## Administrador
-* [[CU Registrar Patrocinador]]
-* [[CU Borrar Patrocinador]]
-* [[CU Borrar Jugador]]
+* [[CU Registrar Patrocinador]] :+1:
+* [[CU Borrar Patrocinador]] :+1:
+* [[CU Borrar Jugador]] :+1:
 * [[CU Crear juego]]
 * [[CU Modificar juego]]
 * [[CU Eliminar juego]]
