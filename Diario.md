@@ -2,11 +2,9 @@
  * Pérdida de un compañero (Davíd Ureba), aliado caído, quedamos dos.
  
  ## Cambios en el analisis:
- * Afinar los nombres de los métodos de Partido, por ejemplo, consultarPartido() pasa a consultarResultado() que devolverá un objeto de tipo Resultado, otro método será actualizarPartido(), que se llamará modificarResultado().
- * Crear la clase Resultado: Equipo ganador, Equipo perdedor, resultado ganador, resultado perdedor.
+ * Afinar los nombres de los métodos de Partido, por ejemplo, consultarPartido() pasa a getGanador() que devolverá el equipo ganador, otro método será actualizarPartido(), que se llamaran setPuntosLocal(), setPuntosVisitante(), getPuntosLocal(), getPuntosVisitante()
  * La clase Juego tiene que tener un método para devolver un torneo seleccionado.
  * La clase torneo tiene que tener un método para devolver un partido seleccionado.
- * La clase ranking estará asociado entre Torneo y Partido.
  * Añadir a torneo un metodo getEstado() que devolverá un string indicando el estado, se calculará dependiendo las fechas.
 
 # 2 de Noviembre
