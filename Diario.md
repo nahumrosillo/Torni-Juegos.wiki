@@ -1,3 +1,6 @@
+# 3 de Noviembre
+ * Pérdida de un compañero, aliado caído, quedamos dos.
+
 # 2 de Noviembre
 * **Nahum**:
  * Revisado algunos casos de usos escritos por Orrequia. Indicado con :+1: 
