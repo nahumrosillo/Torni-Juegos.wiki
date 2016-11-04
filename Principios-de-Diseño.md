@@ -7,7 +7,9 @@
  * Borrar
 
 Aplicando el SRP debe ser encapsulado en otra clase y sea esta la que decida que rol crear dependiendo de quien tenga que registrarse.
+
 Una posible solución puede ser aplicar el patrón Factory, aunque, lo veremos mas adelante si es viable o no.
+
 Otra posible solución es declarar la clase usuario como abstracta y que tenga algún método abstracto.
 Cada rol definirá su comportamiento, no es lo mismo borrar un patrocinador que registrarlo.
 
@@ -19,8 +21,8 @@ Juego almacena los torneos y demás tiene la responsabilidad de mostrar por la U
 
 
 
-* Principio de responsabilidad única (SRP)
-* Principio cerrado-abierto (OCP)
-* Principio de segregación de interfaces (ISP)
-* Principio de sustitución de Liskov (LSP)
-* Principio de inversión de dependencias (DIP)
+### Principio de responsabilidad única (SRP)
+### Principio cerrado-abierto (OCP)
+### Principio de segregación de interfaces (ISP)
+### Principio de sustitución de Liskov (LSP)
+### Principio de inversión de dependencias (DIP)
