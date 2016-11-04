@@ -2,6 +2,7 @@
 
 ![Modelo de Diseño v1](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Modelo%20Dise%C3%B1o%20v1.png)
 
+# Hay que hacer los siguientes cambios
 
 ## Clase Usuario y Roles:
 
