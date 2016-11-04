@@ -1,4 +1,9 @@
-# Clase Usuario y Roles:
+# Diagrama de Diseño aplicando Principios
+
+![Modelo de Diseño v1](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Modelo%20Dise%C3%B1o%20v1.png)
+
+
+## Clase Usuario y Roles:
 
 * La clase usuario almacena datos y además tiene la responsabilidad de validar en el sistema al usuario, hay que aplicar el SRP.
 
@@ -14,7 +19,7 @@ Otra posible solución es declarar la clase usuario como abstracta y que tenga a
 Cada rol definirá su comportamiento, no es lo mismo borrar un patrocinador que registrarlo.
 
 
-# Clase Juego
+## Clase Juego
 
 * Separar la insterfaz gráfica (UI) con el comportamiento.
 Juego almacena los torneos y demás tiene la responsabilidad de mostrar por la UI los torneos, aplicando el principio de SRP.
