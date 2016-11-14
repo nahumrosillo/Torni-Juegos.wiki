@@ -16,6 +16,9 @@ Aplicando el SRP debe ser encapsulado en otra clase y sea esta la que decida que
 
 👍 Una solución sería separar la clase Usuario en dos clases, una para hacer Login, una clase abstracta y heredar de ella otra clase por ejemplo para logear a través del Nick y la contraseña (NickPassLogin), y si el día de mañana queremos añadir la posibilidad de loguear a través del DNI y contraseña (DniPassLogin) o huella dactilar (DniFingerPrintLogin), solo tenemos que crear otra clase y que herede de esta (Login).
 
+👍 Además, añadiríamos un enumerado a la clase Usuario, que tendrán los valores: SuperAdministrador, Administrador, Patrocinador y Jugador, así las clases descendientes desaparecerían.
+
+👍 Añadiremos también una clase StoreLogins, que almacenará los usuarios que están en el Logueados en el sistema actualmente, se añadirán y borrarán así vayan Logueandose o Cerrando sesión.
 
 * 👎 Una posible solución puede ser aplicar el patrón Factory, aunque, lo veremos mas adelante si es viable o no.
 
