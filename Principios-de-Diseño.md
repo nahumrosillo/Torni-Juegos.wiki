@@ -25,10 +25,10 @@ Cada rol definirá su comportamiento, no es lo mismo borrar un patrocinador que 
 
 ## Clases Juego, Torneo, Partidas
 
-* Separar la interfaz del Usuario (UI) con el comportamiento.
+* 👍 Separar la interfaz del Usuario (UI) con el comportamiento.
 Juego, Torneo y Partidas almacena los torneos y demás tiene la responsabilidad de mostrar por la UI los torneos, aplicando el principio de SRP.
 
-* Aplicando el principio de SRP, tanto Juego, como las demás tiene la responsabilidad que en el momento en el que un Juego va a ser creado, este comprobará si las restricciones son correctas y almacenar los Juegos, por lo que debemos separar y crear una clase para la Gestión de Juegos y demás, así si en algún momento cambia alguna restricción, la clase juego no se verá modificada en lo absoluto.
+* 👍 Aplicando el principio de SRP, tanto Juego, como las demás tiene la responsabilidad que en el momento en el que un Juego va a ser creado, este comprobará si las restricciones son correctas y almacenar los Juegos, por lo que debemos separar y crear una clase para la Gestión de Juegos y demás, así si en algún momento cambia alguna restricción, la clase juego no se verá modificada en lo absoluto.
 
 
 
