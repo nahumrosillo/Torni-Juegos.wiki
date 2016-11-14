@@ -14,18 +14,23 @@
 
 Aplicando el SRP debe ser encapsulado en otra clase y sea esta la que decida que rol crear dependiendo de quien tenga que registrarse.
 
-Una posible solución puede ser aplicar el patrón Factory, aunque, lo veremos mas adelante si es viable o no.
+👍 Una solución sería separar la clase Usuario en dos clases, una para hacer Login, una clase abstracta y heredar de ella otra clase por ejemplo para logear a través del Nick y la contraseña (NickPassLogin), y si el día de mañana queremos añadir la posibilidad de loguear a través del DNI y contraseña (DniPassLogin) o huella dactilar (DniFingerPrintLogin), solo tenemos que crear otra clase y que herede de esta (Login).
 
-Otra posible solución es declarar la clase usuario como abstracta y que tenga algún método abstracto.
+
+* 👎 Una posible solución puede ser aplicar el patrón Factory, aunque, lo veremos mas adelante si es viable o no.
+
+* 👎  Otra posible solución es declarar la clase usuario como abstracta y que tenga algún método abstracto.
 Cada rol definirá su comportamiento, no es lo mismo borrar un patrocinador que registrarlo.
 
 
-## Clase Juego
+## Clases Juego, Torneo, Partidas
 
 * Separar la interfaz del Usuario (UI) con el comportamiento.
-Juego almacena los torneos y demás tiene la responsabilidad de mostrar por la UI los torneos, aplicando el principio de SRP.
+Juego, Torneo y Partidas almacena los torneos y demás tiene la responsabilidad de mostrar por la UI los torneos, aplicando el principio de SRP.
 
-* Además aplicando el mismo principio Juego tiene la responsabilidad que en el momento en el que un Juego va a ser creado, este comprobará si las restricciones son correctas y almacenar los Juegos, por lo que debemos separar y crear una clase para la Gestión de Juegos, así si en algún momento cambia alguna restricción, la clase juego no se verá modificada en lo absoluto.
+* Aplicando el principio de SRP, tanto Juego, como las demás tiene la responsabilidad que en el momento en el que un Juego va a ser creado, este comprobará si las restricciones son correctas y almacenar los Juegos, por lo que debemos separar y crear una clase para la Gestión de Juegos y demás, así si en algún momento cambia alguna restricción, la clase juego no se verá modificada en lo absoluto.
+
+
 
 
 ### Principio de responsabilidad única (SRP)
