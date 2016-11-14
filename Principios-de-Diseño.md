@@ -35,6 +35,7 @@ Juego, Torneo y Partidas almacena los torneos y demás tiene la responsabilidad 
 
 
 
+Como tenemos una clase que separa la interfaz del Usuario, con el Dominio, es bueno tambien tener una clase que separe la BD con el Dominio para así seguir el modelo de las 3 capas, dicha clase será abstracta, de la que heredaran de ella la forma en la que guardaremos los registros, en principio será en Memoria, pero mas adelante tendremos que añadir una SQL y guardarlo de forma permanente en el sistema.
 
 ### Principio de responsabilidad única (SRP)
 ### Principio cerrado-abierto (OCP)
