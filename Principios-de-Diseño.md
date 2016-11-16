@@ -1,3 +1,7 @@
+# Arquitectura en 3 Capas
+
+![Arquitectura en 3 Capas](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Arquitectura.png)
+
 # Diagrama de Diseño aplicando Principios
 
 ![Modelo de Diseño v1](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Modelo%20Dise%C3%B1o%20v1.png)
