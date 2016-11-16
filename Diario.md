@@ -1,6 +1,20 @@
-# 3 de Noviembre
- 
-## Cambios en el analisis:
+# 16 de Noviembre
+
+* **Nahum**
+ * Modificado los diagramas de diseño UML aplicando principios en la clase Usuario. Se han añadido nuevas clases porque la clase Usuario tenia muchas responsabilidades. Aparece las clases StoreLogin, LoginHandler, NickPassLogin y el enumerado Rol.
+
+ * Creado el boceto de la arquitectura en 3 capas. Se añade un diagrama de clases con la capa Lógica y de Persistencia, con sus interfaces.
+
+ * Falta por aplicar principios a la clase Torneo, Partido, Equipo y Juego.
+
+ * Más detalles en la página de Principio de Diseño.
+
+ * Corregido algunas faltas de ortografía en la página de Principio de Diseño.
+
+# 12 de Noviembre
+
+ Cambios en el análisis:
+* **Francisco** 
  * Afinar los nombres de los métodos de Partido, por ejemplo, consultarPartido() pasa a getGanador() que devolverá el equipo ganador, otro método será actualizarPartido(), que se llamaran setPuntosLocal(), setPuntosVisitante(), getPuntosLocal(), getPuntosVisitante()
  * La clase Juego tiene que tener un método para devolver un torneo seleccionado: getTorneo().
  * La clase Torneo tiene que tener un método para devolver un partido seleccionado: getPartido().
