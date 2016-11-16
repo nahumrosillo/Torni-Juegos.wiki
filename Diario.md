@@ -1,6 +1,6 @@
 # 3 de Noviembre
  
- ## Cambios en el analisis:
+## Cambios en el analisis:
  * Afinar los nombres de los métodos de Partido, por ejemplo, consultarPartido() pasa a getGanador() que devolverá el equipo ganador, otro método será actualizarPartido(), que se llamaran setPuntosLocal(), setPuntosVisitante(), getPuntosLocal(), getPuntosVisitante()
  * La clase Juego tiene que tener un método para devolver un torneo seleccionado.
  * La clase torneo tiene que tener un método para devolver un partido seleccionado.
