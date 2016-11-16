@@ -1,5 +1,4 @@
 # 3 de Noviembre
- * Pérdida de un compañero (Davíd Ureba), aliado caído, quedamos dos.
  
  ## Cambios en el analisis:
  * Afinar los nombres de los métodos de Partido, por ejemplo, consultarPartido() pasa a getGanador() que devolverá el equipo ganador, otro método será actualizarPartido(), que se llamaran setPuntosLocal(), setPuntosVisitante(), getPuntosLocal(), getPuntosVisitante()
