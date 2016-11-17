@@ -22,6 +22,8 @@ Aplicando el SRP debe ser encapsulado en otra clase y sea esta la que decida que
 
 👍 Añadimos también una clase StoreLogins, que almacenará los usuarios que están logeados en el sistema actualmente. Se añadirán y/o borrarán a medida que vayan logeandose o cerrando sesión.
 
+Tambien creamos una interfaz llamada UsuarioDAO, que tendrá los usuarios que no están en el sistema, de este heredará la clase Usuario.
+
 * 👎 Una posible solución puede ser aplicar el patrón Factory, aunque lo veremos mas adelante si es viable o no.
 
 * 👎  Otra posible solución es declarar la clase Usuario como abstracta y que tenga algún método abstracto.
