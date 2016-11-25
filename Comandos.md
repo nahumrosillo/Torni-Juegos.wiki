@@ -16,9 +16,9 @@ Comando: `ng serve`
 ### Ejecutar los Tests Unitarios con Karma
 Comando: `ng test`
 
-* Ejecutará todos los tests unitarios del software. Mostrará el numero de test con éxito / test totales.
+* Ejecutará todos los tests unitarios del proyecto. Mostrará el numero de tests con éxito / tests totales.
 * Además creará una carpeta `/coverage` que incluye un `index.html`. Al abrirlo te mostrará en tu navegador estadísticas sobre el código del proyecto: Statements, Branches, Functions y Lines.
-* Cada componente tiene su propio fichero con los test unitarios. Se identifican fácilmente porque acaban en `.spec.ts`
+* Cada componente tiene su propio fichero con los test unitarios. Se identifican fácilmente porque acaban en `.spec.ts`, según la documentación oficial de Angular.
 
 ### Ejecutar los Tests "End To End" con Protractor
 
@@ -28,18 +28,18 @@ Comando: `ng e2e`
 
 * Abres una Consola y ejecutas `ng serve` y luego sin cerrarla abres otra Consola y ejecutas `ng e2e`.
 * Ejecutará los tests End To End de todo el software.
-* Los tests End To End están en la carpeta raíz `./e2e`.
+* Los tests End To End están en la carpeta `./e2e`.
 
 
 ***
 
 ## Comandos para desarrollar en Angular 2
 
-### Construir el Proyecto
+### Construir el Proyecto Final
 
 Comando: `ng build -prod`
 
-* No hace falta usar este comando.
+* No hace falta usar este comando en ningún momento.
 * Construye el proyecto en `/dist` con los ficheros de producción.
 
 ### Generar el Scaffolding
@@ -59,5 +59,5 @@ Interface | `ng g interface my-new-interface`
 Enum      | `ng g enum my-new-enum`
 Modulo    | `ng g module my-module`
 
-* Por ejemplo: `ng generate component UsesrManager` te creara una carpeta dentro de `app` con el nombre de UsersManager y dentro todos los ficheros necesarios (.html, .css, .ts y .spect.ts).
+* Por ejemplo: `ng generate component UsersManager` te creara una carpeta dentro de `app` con el nombre de UsersManager y dentro todos los ficheros necesarios (.html, .css, .ts y .spect.ts).
 * Automáticamente la próxima vez que se ejecuten las pruebas unitarias con Karma, se ejecutaran los tests unitarios del nuevo componente creado.
