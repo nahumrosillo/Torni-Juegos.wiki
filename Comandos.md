@@ -17,6 +17,8 @@ Comando: `ng serve`
 Comando: `ng test`
 
 * Ejecutará todos los tests unitarios del proyecto. Mostrará el numero de tests con éxito / tests totales.
+* Para ver en detalle los tests. Haz click en DEBUG en el navegador. En la nueva pestaña, abrir la consola del navegador y deberá mostrarse los test con éxito o fallados.
+
 * Además creará una carpeta `/coverage` que incluye un `index.html`. Al abrirlo te mostrará en tu navegador estadísticas sobre el código del proyecto: Statements, Branches, Functions y Lines.
 * Cada componente tiene su propio fichero con los test unitarios. Se identifican fácilmente porque acaban en `.spec.ts`, según la documentación oficial de Angular.
 
