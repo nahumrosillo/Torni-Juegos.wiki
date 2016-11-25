@@ -1,11 +1,11 @@
 # 25 de Noviembre
 
-Comienza la implementación en Angular 2. Hemos elegido Angular 2 por varios motivos:
-* Es nuevo: Fue lanzado en septiembre/octubre de 2016.
+* Creada la pagina Comando: Incluye todos los comandos para evaluar el proyecto y desarrollar en angular 2.
 
-* Con futuro: Angular 1 ya fue un éxito; Angular 2 soluciona los problemas que tuvieron con la versión anterior ademas de añadir nuevas características. Además Google está detrás del proyecto.
-
-* Mejorará nuestro currículum: Nos supone un reto aprender Angular 2 y ejecutar test unitarios en ese lenguaje, pero merecerá la pena. Desde un primer momento pensamos en Java, pero ya tenemos experiencia en él. Angular 2 incorpora TypeScript y añade POO a JavaScript. No debería haber grandes problemas.
+* Comienza la implementación en Angular 2. Hemos elegido Angular 2 por varios motivos:
+ * Es nuevo: Fue lanzado en septiembre/octubre de 2016.
+ * Con futuro: Angular 1 ya fue un éxito; Angular 2 soluciona los problemas que tuvieron con la versión anterior ademas de añadir nuevas características. Además Google está detrás del proyecto.
+ * Mejorará nuestro currículum: Nos supone un reto aprender Angular 2 y ejecutar tests unitarios en ese lenguaje, pero merecerá la pena. Desde un primer momento pensamos en Java, pero ya tenemos experiencia en él. Angular 2 incorpora TypeScript y añade OO a JavaScript. No debería haber grandes problemas.
 
 # 24 de Noviembre
 
