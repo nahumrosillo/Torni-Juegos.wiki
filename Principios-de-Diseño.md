@@ -2,10 +2,6 @@
 
 ![Arquitectura en 3 Capas](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Arquitectura.png)
 
-# Diagrama de Diseño aplicando Principios
-
-![Modelo de Diseño v1](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Modelo%20Dise%C3%B1o%20v1.png)
-
 ## Clase Usuario y Roles:
 
 * La clase usuario almacena datos y además tiene la responsabilidad de validar en el sistema al usuario, hay que aplicar el SRP.
