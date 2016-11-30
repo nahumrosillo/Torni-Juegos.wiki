@@ -1,3 +1,6 @@
+# 30 de Noviembre
+* Implementado la clase User y sus pruebas unitarias.
+
 # 25 de Noviembre
 
 * Creada la pagina Comando: Incluye todos los comandos para evaluar el proyecto y desarrollar en angular 2.
