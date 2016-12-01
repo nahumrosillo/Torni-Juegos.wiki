@@ -1,5 +1,7 @@
 # 1 de Diciembre
 * Implementado la clase Team y sus pruebas unitarias.
+* Aplicado el Patron Singleton en Memory (Base de Dato) y explicado en la pagina Patrones de Diseño.
+* Implementado la clase Memory, que almacena los registros en una base de datos en memoria.
 
 # 30 de Noviembre
 * Implementado la clase User y sus pruebas unitarias.
