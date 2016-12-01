@@ -1,3 +1,6 @@
+# 1 de Diciembre
+* Implementado la clase Team y sus pruebas unitarias.
+
 # 30 de Noviembre
 * Implementado la clase User y sus pruebas unitarias.
 
