@@ -5,7 +5,7 @@
    * [[Diagramas de Caso de Uso]]
    * [[Casos de Usos]]
    * [[Modelo Conceptual]]
- * [[Principios de Diseño]]
+ * [[Diseño]]
  * Implementación con Angular 2
   * [[Comandos]]
  * [[Diario]]
