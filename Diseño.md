@@ -37,9 +37,3 @@ Juego, Torneo y Partidas almacena datos y además tienen la responsabilidad de m
 
 Es necesario crear una clase que separe la Base de Datos del Dominio para así seguir el modelo de 3 capas. Dicha clase será abstracta, de la que heredaran de ella la forma en la que guardaremos los registros, en principio será en Memoria, pero mas adelante tendremos que añadir una para guardarlo en una base de datos real y guardarlo de forma permanente en el sistema.
 ***
-## Principios para no tener que usar las transparecencias y recordar cada uno. No estarán en la entrega final
-* Principio de responsabilidad única (SRP)
-* Principio cerrado-abierto (OCP)
-* Principio de segregación de interfaces (ISP)
-* Principio de sustitución de Liskov (LSP)
-* Principio de inversión de dependencias (DIP)
