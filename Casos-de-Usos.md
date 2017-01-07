@@ -1,34 +1,34 @@
 # Lista de Casos de Usos
 
 ## Invitado
-* [[CU Registrar Jugador]] :+1: 
+* [[CU Registrar Jugador]]
 
 ## Usuario
-* [[CU Validar Usuario]] :+1: 
-* [[CU Modificar Datos Personales]] :+1:
-* [[CU Mostrar juegos]] :+1: 
-* [[CU Consultar juego]] :+1: 
-* [[CU Mostrar partidos]] :+1: 
-* [[CU Consultar partido]] :+1: 
-* [[CU Mostrar torneos]] :+1: 
-* [[CU Consultar torneo]] :+1: 
-* [[CU Consultar ranking torneo]] :+1: 
+* [[CU Validar Usuario]]
+* [[CU Modificar Datos Personales]]
+* [[CU Mostrar juegos]] 
+* [[CU Consultar juego]]
+* [[CU Mostrar partidos]]
+* [[CU Consultar partido]]
+* [[CU Mostrar torneos]] 
+* [[CU Consultar torneo]] 
+* [[CU Consultar ranking torneo]] 
 
 ## Superadministrador
-* [[CU Registrar Administrador]] :+1:
-* [[CU Borrar Administrador]] :+1:
-* [[CU Borrar Jugador]] :+1:
+* [[CU Registrar Administrador]] 
+* [[CU Borrar Administrador]] 
+* [[CU Borrar Jugador]] 
 
 ## Administrador
-* [[CU Registrar Patrocinador]] :+1:
-* [[CU Borrar Patrocinador]] :+1:
-* [[CU Borrar Jugador]] :+1:
+* [[CU Registrar Patrocinador]]
+* [[CU Borrar Patrocinador]] 
+* [[CU Borrar Jugador]] 
 * [[CU Crear juego]]
 * [[CU Modificar juego]]
 * [[CU Eliminar juego]]
 
 ## Patrocinador
-* [[CU Crear torneo]] :+1:
+* [[CU Crear torneo]] 
 * [[CU Finalizar torneo]]
 * [[CU Crear partida]]
 * [[CU Iniciar partida]]
