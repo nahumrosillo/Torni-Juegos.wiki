@@ -1,4 +1,4 @@
-# Arquitectura en 3 Capas
+# Arquitectura
 
 ![Arquitectura en 3 Capas](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Arquitectura.png)
 
