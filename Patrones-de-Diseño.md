@@ -42,7 +42,7 @@ Desde fuera de la clase no se puede llamar al constructor, es privado. La única
 Necesitabamos conseguir que Match avisara al torneo una vez que este finalize para este poder actualizarse, si todas las partidas actuales están terminadas, torneo crea nuevas partidas con los ganadores de la anterior. Lo mismo pasa cuando Torneo cambia, este debe de avisar al Ranking para que se actualice y mantenga los resultados en tiempo real.
 
 ### Implementación:
-
+```typescript
 export interface Observer {
 	update(...any);
 }
@@ -52,7 +52,7 @@ export interface Subject {
 	removeObserver(observer: Observer);
 	notify();
 }
-
+```
 Tenemos dos interfaces, el Observer es la clase que se debe de actualizar y Subject es la clase que cuando cambie, tiene que notificar al Observer para que se actualize.
 
 ### Explicación:
@@ -71,6 +71,7 @@ La clase Ranking, tiene el rol de Object, una vez que torneo avisa al Ranking pa
 Veíamos que Tournament tenía muchas responsabilidades, entre ellas, tenía que crear todas las partidas y una vez que estas se iban finalizando, volvía a crear nuevas partidas, y con el fin de que en el futuro podemos crear mas tipos de partidas, actualmente solo existe la interfaz Match y un tipo concreto de Match, que se llama NormalMatch, pero en el futuro pensamos que podrían existir otros típos, como por ejemplo: QuickMarch.
 
 ### Implementación:
+```typescript
 export interface MatchFactory {
 
 	createMatchs(tournament: Tournament, teams: Array<Team>): Array<Match>;
@@ -110,7 +111,7 @@ export class NormalMatchFactory implements MatchFactory {
 		return matchs;
 	}
 }
-
+```
 ### Explicación: 
 Como vemos en la implementación, esta factoría únicamente tiene un método que se llama createMatchs, que devuelve un array de partidas, a partir de los equipos que recibe y los equipos que no pudiese competir en la ronda anterior que está incluido dentro de la factoría.
 
