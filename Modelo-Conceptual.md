@@ -1,6 +1,6 @@
 
 ### Diagrama del Modelo Conceptual de Datos
-![Modelo Conceptual de Datos](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Modelo%20Conceptual%20de%20Datos.png)
+![Modelo Conceptual de Datos](https://github.com/nahumrosillo/Torni-Juegos/blob/master/Torni-Juegos/figuresWiki/Modelo%20Conceptual%20de%20Datos.png)
 
 ### Restricciones del Modelo
 
