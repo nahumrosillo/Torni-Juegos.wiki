@@ -1,6 +1,6 @@
 # Arquitectura
 
-![Arquitectura en 3 Capas](https://github.com/nahumrosillo/Torni-Juegos/blob/master/figuresWiki/Arquitectura.png)
+![Arquitectura en 3 Capas](https://github.com/nahumrosillo/Torni-Juegos/blob/master/Torni-Juegos/figuresWiki/Arquitectura.png)
 
 ## Clase Usuario y Roles:
 
