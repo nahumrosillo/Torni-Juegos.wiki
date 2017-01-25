@@ -115,6 +115,15 @@ export class NormalMatchFactory implements MatchFactory {
 ### Explicación: 
 Como vemos en la implementación, esta factoría únicamente tiene un método que se llama createMatchs, que devuelve un array de partidas, a partir de los equipos que recibe y los equipos que no pudiese competir en la ronda anterior que está incluido dentro de la factoría.
 
+### Creación: 
+ 1. El tournament concreto llama al método de creación de la factoría concreta de Match inyectado por parámetro.
+ 2. Este crea las partidas concretas y lo devuelve en un array.
+
+## Clase: Tournament
+
+### Motivación:
+La clase Game solo podía contener un tipo de torneo, pero pensamos que en el futuro podrían existir mas tipos de torneos, aunque actualmente solo existe NormalTournament, en el futuro se podría crear la clase QuickTournament, por ejemplo.
+
 ### Creación:
  1. El patrocinador selecciona el tipo de partida que desea crear (Normal, Quick, futuro tipos de partidas).
  2. El patrocinador selecciona el tipo de torneo que desea crear (Normal, Friendly, Quick, etc).
@@ -122,9 +131,4 @@ Como vemos en la implementación, esta factoría únicamente tiene un método qu
  4. El sistema crea la factoria concreta de Tournament.
  5. El sistema llama al metodo de creacion de la factoria concreta de Tournament recibiendo como parametro la factoria concreta de Match.
  6. La factoria concreta de Tournament devuelve el Tournament concreto.
-
-## Clase: Tournament
-
-### Motivación:
-La clase Game solo podía contener un tipo de torneo, pero pensamos que en el futuro podrían existir mas tipos de torneos, aunque actualmente solo existe NormalTournament, en el futuro se podría crear la clase QuickTournament, por ejemplo.
 
