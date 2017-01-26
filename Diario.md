@@ -1,3 +1,36 @@
+# 26 de Enero
+* Arreglado problemas con las fechas de las partidas de un Torneo.
+* Arreglado un pequeño problema con el patrón Iterador.
+* Agregado algunas restricciones faltantes.
+* Actualizar el modelo de clases de diseño tras los cambios durante el proceso.
+
+# 22 de Enero
+* Implementado el patrón Factory Method.
+* Hemos puesto Tournament y Match como una interfaz y luego implementado NormalTournament y MatchTournament para dejar abierto en un futuro más tipos concreto de Match y Tournament.
+
+# 19 de Enero
+* Planteamiento de implementar el patrón Factory Method.
+
+# 12 de Enero
+* Añadido funcionalidad a la clase Tournament, Añadir, eliminar y buscar jugador en el. Para que puedan inscribirse y sus pruebas unitarias correspondientes.
+
+# Periodo de Navidad
+* Arreglamos todos los problemas entre las partidas que contiene el torneo.
+* Terminada la clase Ranking y sus pruebas unitarias.
+* Utilizado el patrón observador entre Ranking y Tournament para que este se actualice.
+
+# 23 de Diciembre
+* Surgió un problema con las partidas que contiene un torneo, implementamos el patrón observador ello.
+* Vamos a incorporar la clase Ranking que tambien es con el mismo patrón.
+
+# 15 de Diciembre
+* Terminada la clase Tournament y sus pruebas unitarias.
+* Terminada la clase Game y sus pruebas unitarias.
+
+# 10 de Diciembre
+* Implementado el patrón Iterador, para iterar un team para obtener los distintos Jugadores.
+* Terminada la clase Match y sus pruebas unitarias.
+
 # 4 de Diciembre
 * Terminado Login Manager. Ahora se puede logear en el sistema 1 usuario.
 * Iniciado la implementacion de User Manager
