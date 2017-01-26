@@ -3,13 +3,26 @@
 * Arreglado un pequeño problema con el patrón Iterador.
 * Agregado algunas restricciones faltantes.
 * Actualizar el modelo de clases de diseño tras los cambios durante el proceso.
+* Limpieza de comentarios inutiles.
+* Refactorizado el servicio de BD. Ya no tiene metodos para gestionar Usuarios, pues los usuarios se almacenan en mLab.
 
 # 22 de Enero
 * Implementado el patrón Factory Method.
 * Hemos puesto Tournament y Match como una interfaz y luego implementado NormalTournament y MatchTournament para dejar abierto en un futuro más tipos concreto de Match y Tournament.
+* Mejorado el HTML y el CSS.
+* Implementado la posibilidad de usar MongoDB en Docker para almacenar los Usuarios. No obstante, el sistema sigue usando mLab para los Usuarios.
 
 # 19 de Enero
 * Planteamiento de implementar el patrón Factory Method.
+
+# 13 de Enero ~ 15 de Enero
+* Implementado la API REST para usar MongoDB alojado en mLab.
+  * Ahora todos los Usuarios del sistema se alojan en la nube.
+  * Los Juegos se siguen almacenando en memoria local.
+
+* Ahora la App se ejecuta sobre Docker.
+* Mejorado el HTML y el CSS. Ahora usa un tema mas limpio de Bootstrap.
+* Listo para entregar la app para la asignatura de IISS.
 
 # 12 de Enero
 * Añadido funcionalidad a la clase Tournament, Añadir, eliminar y buscar jugador en el. Para que puedan inscribirse y sus pruebas unitarias correspondientes.
