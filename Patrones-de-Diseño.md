@@ -135,6 +135,77 @@ Como vemos en la implementación, esta factoría únicamente tiene un método qu
 
 # 3. Patrones de Comportamiento
 
+# Iterator
+
+## Clases: Team, Tournament, Ranking y Game
+
+### Motivación:
+Dado que en todos los casos hemos utilizado un Array como clase contenedora, y este aunque posee Iteradores, su utilización es muy variada a los iteradores de otros lenguajes, hay que utilizar como 3 o 4 clases de iteradores distintos para que todo funcione, dado a esta dificultad y mala implementación, hemos decidido aportarle nosotros un iterador implementado por nosotros a estas clases, con el fin de ocultar la la forma en la que almacena nuestras clases los distintos tipos de objetos.
+
+### Implementación:
+```typescript
+export interface Iterator
+{
+    begin(): any;
+    prev(): any;
+    next(): any;
+    end(): any;
+    hasNext(): boolean;
+    hasPrev(): boolean;
+    current(): any;
+}
+
+export interface Aggregator {
+    iterator(): Iterator;
+}
+
+export class IndexIterator implements Iterator
+{
+    private index: number = 0;
+    private collection: any;
+
+    constructor(collection: any) {
+        this.collection = collection;
+    }
+
+    begin(): any {
+        return this.collection[0];
+    }
+    
+    next(): any {
+       return this.collection[this.index++]; 
+    }
+
+    prev(): any {
+        return this.collection[this.index--];
+    }
+
+    hasNext(): boolean {
+        return this.index < this.collection.length;
+    } 
+
+    hasPrev(): boolean {
+        return this.index !== 0;
+    }
+
+    end(): any {
+        return this.collection[this.collection.length-1];
+    }
+
+    current(): any {
+      return this.collection[this.index];
+    }
+}
+```
+
+### Explicación:
+Tenemos la interfaz Iterator, que es la que estará visible desde el lado del cliente. También tenemos la interfaz Aggregator que de esta extenderá nuestras clases y luego tenemos un tipo de implementación de Iterator, lo llamamos IndexIterator, ya que el Array se puede acceder a través de índices, pero esta clase no la ve el cliente.
+Nuestras clases únicamente tienen un método llamado `iterator()` obtenido de la interfaz Aggregator que internamente creará el tipo concreto de Iterator y devolverá un Iterator (la interfaz común de todos los iterators concretos.
+Si iteramos un Team, podremos ver todos los usuarios pertenecientes a dicho equipo.
+Si iteramos un Tournament, podremos ver todas las partidas que existen en el torneo actualmente.
+Si iteramos un Ranking, podremos ver todos los ScoreTeam, que cada uno de ellos almacena el equipo, la puntuación de cada uno y veces que ha ganado o perdido.
+Si iteramos un Game, podremos ver todos los Tournament pertenecientes a dicho Game.
+
 # Observer
 
 ## Clase: Tournament, Match y Ranking
