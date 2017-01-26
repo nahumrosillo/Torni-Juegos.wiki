@@ -137,9 +137,9 @@ No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema
 
 ## ¿Porqué?
 
- 1. Adapter
+ 1. Adapter: Pudiera tener sentido si en un futuro alguna interfaz no concuerda con la que se necesita. En esta primera version del proyecto está tan bién diseñado, que no es necesario de crear adaptadores para seguir ampliando el sistema.
 
- 2. Bridge
+ 2. Bridge: La creacion de algún tipo de partida o torneo se hace de manera concreta. Se crea y se guarda en la base de datos. En ningun momento necesitamos cambiar de implementacion de un tipo de partida o torneo concreto.
 
  3. Composite: En nuestro software, no existe un Componente que de manera recursiva pueda ser otro componente:
  
@@ -155,9 +155,9 @@ No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema
 
  5. Facade: La arquitectura de Angular favorece la creación de componentes muy concretos sin la necesidad de crear subsistemas complejos. En nuestro sistemas, desarrollamos los componentes en horizontal, y no en vertical que genere dependencias.
 
- 6. Flyweight
+ 6. Flyweight: Este patron no es aplicable a nuestro proyecto. No necesitamos ahorro en almacenamiento.
 
- 7. Proxy
+ 7. Proxy: Este patron no es aplicable a nuestro proyecto. Nuestro proyecto no es tan complejo para necesitar que algunos objetos sean proxy. O tienes el objeto completo o no lo tienes.
 
 # 3. Patrones de Comportamiento
 
