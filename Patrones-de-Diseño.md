@@ -151,7 +151,7 @@ No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema
 
   3.4. Team tendrá solo Jugadores.
 
- 4. Decorator
+ 4. Decorator: No necesitamos añadir responsabilidades adicionales en tiempo de ejecucion. Las responsabilidades estan asignadas a cada clase concreta. Si hay que definir nuevas responsabilidades se tira de nuevas interfaces.
 
  5. Facade: La arquitectura de Angular favorece la creación de componentes muy concretos sin la necesidad de crear subsistemas complejos. En nuestro sistemas, desarrollamos los componentes en horizontal, y no en vertical que genere dependencias.
 
