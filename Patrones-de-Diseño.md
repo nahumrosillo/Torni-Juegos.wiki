@@ -133,6 +133,8 @@ Como vemos en la implementación, esta factoría únicamente tiene un método qu
 
 # 2. Patrones Estructurales
 
+No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema, no hemos visto en ningún caso la posibilidad de aplicar ninguno de los patrones tras una investigación de todos estos patrones.
+
 # 3. Patrones de Comportamiento
 
 # Iterator
