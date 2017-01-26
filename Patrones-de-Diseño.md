@@ -1,3 +1,4 @@
+1. Patrones de Construcción:
 # Singleton
 
 ## Clase: Memory
