@@ -39,7 +39,7 @@ Desde fuera de la clase no se puede llamar al constructor, es privado. La única
 ## Clase: Tournament, Match y Ranking
 
 ### Motivación: 
-Necesitabamos conseguir que Match avisara al torneo una vez que este finalize para este poder actualizarse, si todas las partidas actuales están terminadas, torneo crea nuevas partidas con los ganadores de la anterior. Lo mismo pasa cuando Torneo cambia, este debe de avisar al Ranking para que se actualice y mantenga los resultados en tiempo real.
+Necesitabamos conseguir que Match avisara al torneo una vez que este finalice para este poder actualizarse, si todas las partidas actuales están terminadas, torneo crea nuevas partidas con los ganadores de la anterior. Lo mismo pasa cuando Torneo cambia, este debe de avisar al Ranking para que se actualice y mantenga los resultados en tiempo real.
 
 ### Implementación:
 ```typescript
@@ -53,13 +53,13 @@ export interface Subject {
 	notify();
 }
 ```
-Tenemos dos interfaces, el Observer es la clase que se debe de actualizar y Subject es la clase que cuando cambie, tiene que notificar al Observer para que se actualize.
+Tenemos dos interfaces, el Observer es la clase que se debe de actualizar y Subject es la clase que cuando cambie, tiene que notificar al Observer para que se actualice.
 
 ### Explicación:
 
-La clase Tournament, implementa ambos roles, ya que se tiene que actualizar, y cuando se actualize, debe de llamar a Ranking para que este se actualize.
+La clase Tournament, implementa ambos roles, ya que se tiene que actualizar, y cuando se actualice, debe de llamar a Ranking para que este se actualice.
 
-La clase Match, tiene el rol de Subject, una vez que la partida finaliza, avisa a torneo para que se actualize y si este no tiene mas partidas no finalizadas, creará nuevas partidas partiendo de los ganadores anteriores.
+La clase Match, tiene el rol de Subject, una vez que la partida finaliza, avisa a torneo para que se actualice y si este no tiene mas partidas no finalizadas, creará nuevas partidas partiendo de los ganadores anteriores.
 
 La clase Ranking, tiene el rol de Object, una vez que torneo avisa al Ranking para que se actualice, este deberá mantener los resultados al día.
 
@@ -68,7 +68,7 @@ La clase Ranking, tiene el rol de Object, una vez que torneo avisa al Ranking pa
 ## Clase: Match
 
 ### Motivación:
-Veíamos que Tournament tenía muchas responsabilidades, entre ellas, tenía que crear todas las partidas y una vez que estas se iban finalizando, volvía a crear nuevas partidas, y con el fin de que en el futuro podemos crear mas tipos de partidas, actualmente solo existe la interfaz Match y un tipo concreto de Match, que se llama NormalMatch, pero en el futuro pensamos que podrían existir otros típos, como por ejemplo: QuickMarch.
+Veíamos que Tournament tenía muchas responsabilidades, entre ellas, tenía que crear todas las partidas y una vez que estas se iban finalizando, volvía a crear nuevas partidas, y con el fin de que en el futuro podemos crear mas tipos de partidas, actualmente solo existe la interfaz Match y un tipo concreto de Match, que se llama NormalMatch, pero en el futuro pensamos que podrían existir otros tipos, como por ejemplo: QuickMarch.
 
 ### Implementación:
 ```typescript
@@ -113,7 +113,7 @@ export class NormalMatchFactory implements MatchFactory {
 }
 ```
 ### Explicación: 
-Como vemos en la implementación, esta factoría únicamente tiene un método que se llama createMatchs, que devuelve un array de partidas, a partir de los equipos que recibe y los equipos que no pudiese competir en la ronda anterior si las hubiere, que están incluido dentro de la factoría.
+Como vemos en la implementación, esta factoría únicamente tiene un método que se llama createMatchs, que devuelve un array de Match concretos, en este caso, como solo existe NormalMatchFactory que crea NormalMatch, a partir de los equipos que recibe y los equipos que no pudiese competir en la ronda anterior si las hubiere, que están incluido dentro de la factoría.
 
 ### Creación: 
  1. El tournament concreto llama al método de creación de la factoría concreta de Match inyectado por parámetro.
@@ -147,12 +147,14 @@ export class NormalTournamentFactory implements TournamentFactory {
 	}
 }
 ```
+### Explicación: 
+Como vemos en la implementación, esta factoría únicamente tiene un método que se llama createTournament, que devuelve un tipo concreto de Tournament, en este caso solo existe NormalTournamentFactory, que crea NormalTournament.
 
 ### Creación:
  1. El patrocinador selecciona el tipo de partida que desea crear (Normal, Quick, futuro tipos de partidas).
  2. El patrocinador selecciona el tipo de torneo que desea crear (Normal, Friendly, Quick, etc).
- 3. El sistema crear la factoria concreta de Match.
- 4. El sistema crea la factoria concreta de Tournament.
- 5. El sistema llama al metodo de creacion de la factoria concreta de Tournament recibiendo como parametro la factoria concreta de Match.
- 6. La factoria concreta de Tournament devuelve el Tournament concreto.
+ 3. El sistema crear la factoría concreta de Match.
+ 4. El sistema crea la factoría concreta de Tournament.
+ 5. El sistema llama al método de creación de la factoría concreta de Tournament recibiendo como parámetro la factoría concreta de Match.
+ 6. La factoría concreta de Tournament devuelve el Tournament concreto.
 
