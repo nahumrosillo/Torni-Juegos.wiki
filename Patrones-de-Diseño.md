@@ -138,7 +138,9 @@ No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema
 ## ¿Porqué?
 
  1. Adapter
+
  2. Bridge
+
  3. Composite: En nuestro software, no existe un Componente que de manera recursiva pueda ser otro componente:
  
   3.1. Game tendrá solo Tournaments.
@@ -147,11 +149,14 @@ No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema
 
   3.3. Match tendrá solo equipos (en concreto para NormalMatch únicamente 2).
 
-  3.4.  Team tendrá solo Jugadores.
+  3.4. Team tendrá solo Jugadores.
 
  4. Decorator
+
  5. Facade
+
  6. Flyweight
+
  7. Proxy
 
 # 3. Patrones de Comportamiento
