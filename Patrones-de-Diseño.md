@@ -125,7 +125,7 @@ Como vemos en la implementación, esta factoría únicamente tiene un método qu
 La clase Game solo podía contener un tipo de torneo, pero pensamos que en el futuro podrían existir mas tipos de torneos, aunque actualmente solo existe NormalTournament, en el futuro se podría crear la clase QuickTournament, por ejemplo.
 
 ### Implementación:
-```
+```typescript
 export interface TournamentFactory {
 
 	createTournament(name: string, startIns: Date, endIns: Date, 
