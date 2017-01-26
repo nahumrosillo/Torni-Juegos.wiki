@@ -1,4 +1,4 @@
-# 1. Patrones de Construcción:
+# 1. Patrones de Creación:
 
 # Singleton
 
@@ -35,35 +35,6 @@ export class Memory implements BD
 ```
 
 Desde fuera de la clase no se puede llamar al constructor, es privado. La única manera es llamando al método `static getInstance()`, que devuelve su propia instancia y solo la primera vez se instancia.
-
-# Observer
-
-## Clase: Tournament, Match y Ranking
-
-### Motivación: 
-Necesitabamos conseguir que Match avisara al torneo una vez que este finalice para este poder actualizarse, si todas las partidas actuales están terminadas, torneo crea nuevas partidas con los ganadores de la anterior. Lo mismo pasa cuando Torneo cambia, este debe de avisar al Ranking para que se actualice y mantenga los resultados en tiempo real.
-
-### Implementación:
-```typescript
-export interface Observer {
-	update(...any);
-}
-
-export interface Subject {
-	registerObserver(observer: Observer);
-	removeObserver(observer: Observer);
-	notify();
-}
-```
-Tenemos dos interfaces, el Observer es la clase que se debe de actualizar y Subject es la clase que cuando cambie, tiene que notificar al Observer para que se actualice.
-
-### Explicación:
-
-La clase Tournament, implementa ambos roles, ya que se tiene que actualizar, y cuando se actualice, debe de llamar a Ranking para que este se actualice.
-
-La clase Match, tiene el rol de Subject, una vez que la partida finaliza, avisa a torneo para que se actualice y si este no tiene mas partidas no finalizadas, creará nuevas partidas partiendo de los ganadores anteriores.
-
-La clase Ranking, tiene el rol de Object, una vez que torneo avisa al Ranking para que se actualice, este deberá mantener los resultados al día.
 
 # Factory Method
 
@@ -160,3 +131,35 @@ Como vemos en la implementación, esta factoría únicamente tiene un método qu
  5. El sistema llama al método de creación de la factoría concreta de Tournament recibiendo como parámetro la factoría concreta de Match.
  6. La factoría concreta de Tournament devuelve el Tournament concreto.
 
+# 2. Patrones Estructurales
+
+# 3. Patrones de Comportamiento
+
+# Observer
+
+## Clase: Tournament, Match y Ranking
+
+### Motivación: 
+Necesitabamos conseguir que Match avisara al torneo una vez que este finalice para este poder actualizarse, si todas las partidas actuales están terminadas, torneo crea nuevas partidas con los ganadores de la anterior. Lo mismo pasa cuando Torneo cambia, este debe de avisar al Ranking para que se actualice y mantenga los resultados en tiempo real.
+
+### Implementación:
+```typescript
+export interface Observer {
+	update(...any);
+}
+
+export interface Subject {
+	registerObserver(observer: Observer);
+	removeObserver(observer: Observer);
+	notify();
+}
+```
+Tenemos dos interfaces, el Observer es la clase que se debe de actualizar y Subject es la clase que cuando cambie, tiene que notificar al Observer para que se actualice.
+
+### Explicación:
+
+La clase Tournament, implementa ambos roles, ya que se tiene que actualizar, y cuando se actualice, debe de llamar a Ranking para que este se actualice.
+
+La clase Match, tiene el rol de Subject, una vez que la partida finaliza, avisa a torneo para que se actualice y si este no tiene mas partidas no finalizadas, creará nuevas partidas partiendo de los ganadores anteriores.
+
+La clase Ranking, tiene el rol de Object, una vez que torneo avisa al Ranking para que se actualice, este deberá mantener los resultados al día.
