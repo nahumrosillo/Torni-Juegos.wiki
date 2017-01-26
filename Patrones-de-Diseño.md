@@ -135,6 +135,20 @@ Como vemos en la implementación, esta factoría únicamente tiene un método qu
 
 No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema, no hemos visto en ningún caso la posibilidad de aplicar ninguno de los patrones tras una investigación de todos estos patrones.
 
+## ¿Porqué?
+
+ 1. Adapter
+ 2. Bridge
+ 3. Composite: En nuestro software, no existe un Componente que de manera recursiva pueda ser otro componente: 
+    Game tendrá solo Tournaments.
+    Tournament tendrá solo Matchs.
+    Match tendrá solo equipos (en concreto para NormalMatch únicamente 2).
+    Team tendrá solo Jugadores.
+ 4. Decorator
+ 5. Facade
+ 6. Flyweight
+ 7. Proxy
+
 # 3. Patrones de Comportamiento
 
 # Iterator
