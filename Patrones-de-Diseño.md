@@ -80,22 +80,21 @@ export class NormalMatchFactory implements MatchFactory {
 
 	private currentDateMatch: Date;
 	private difDateMatchs: number;
-
 	private teams: Array<Team>;
 
 	constructor(startT: Date, endT: Date, nTeams: number) {
 
 		this.currentDateMatch = startT;
-		this.difDateMatchs = (endT.getTime() - startT.getTime()) / nTeams-1;
+		this.difDateMatchs = (endT.getTime() - startT.getTime()) / (nTeams-2);
 
 		this.teams = new Array<Team>();
 	}
  
 	createMatchs(tournament: Tournament, teams: Array<Team>): Array<Match> {
 
-		for(let i: number = 0 ; i < teams.length ; ++i) {
+
+		for(let i: number = 0 ; i < teams.length ; ++i)
 			this.teams.push(teams[i]);
-		}
 
 		let matchs: Array<Match> = new Array<Match>();
 
@@ -103,8 +102,9 @@ export class NormalMatchFactory implements MatchFactory {
 
 			let teamLocal: Team = this.teams.shift();
 			let teamVisitor: Team = this.teams.shift();
+			let fecha: Date = new Date(this.currentDateMatch);
 
-			matchs.push(new NormalMatch(tournament, this.currentDateMatch, teamLocal, teamVisitor));
+			matchs.push(new NormalMatch(tournament, fecha, teamLocal, teamVisitor));
 
 			this.currentDateMatch.setTime(this.currentDateMatch.getTime() + this.difDateMatchs);
 		}
@@ -113,7 +113,7 @@ export class NormalMatchFactory implements MatchFactory {
 }
 ```
 ### Explicación: 
-Como vemos en la implementación, esta factoría únicamente tiene un método que se llama createMatchs, que devuelve un array de partidas, a partir de los equipos que recibe y los equipos que no pudiese competir en la ronda anterior que está incluido dentro de la factoría.
+Como vemos en la implementación, esta factoría únicamente tiene un método que se llama createMatchs, que devuelve un array de partidas, a partir de los equipos que recibe y los equipos que no pudiese competir en la ronda anterior si las hubiere, que están incluido dentro de la factoría.
 
 ### Creación: 
  1. El tournament concreto llama al método de creación de la factoría concreta de Match inyectado por parámetro.
@@ -123,6 +123,30 @@ Como vemos en la implementación, esta factoría únicamente tiene un método qu
 
 ### Motivación:
 La clase Game solo podía contener un tipo de torneo, pero pensamos que en el futuro podrían existir mas tipos de torneos, aunque actualmente solo existe NormalTournament, en el futuro se podría crear la clase QuickTournament, por ejemplo.
+
+### Implementación:
+```
+export interface TournamentFactory {
+
+	createTournament(name: string, startIns: Date, endIns: Date, 
+			startTour: Date,  endTour: Date, teams: Array<Team>, typeMatch: MatchFactory): Tournament
+}
+
+export class NormalTournamentFactory implements TournamentFactory {
+
+	private newTournament: Tournament;
+
+	NormalTournamentFactory() {}
+
+	createTournament(name: string, startIns: Date, endIns: Date, 
+			startTour: Date,  endTour: Date, teams: Array<Team>, typeMatch: MatchFactory): Tournament
+	{
+		this.newTournament = new NormalTournament(name, startIns, endIns, startTour, endTour, teams, typeMatch);
+
+		return this.newTournament;
+	}
+}
+```
 
 ### Creación:
  1. El patrocinador selecciona el tipo de partida que desea crear (Normal, Quick, futuro tipos de partidas).
