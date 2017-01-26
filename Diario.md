@@ -9,7 +9,7 @@
 # 24 de Enero
 * Creamos e implementamos 2 Factorias. TournamentFactory y MatchFactory. Son los responsables de crear Torneos y Partidas concretas.
 * Depurado los pequeños fallos que arrastraba MatchManager y TournamentManager.
-* Incorporamos las 2 Factorias al proyecto. Pasa los test unitarios.
+* Incorporamos las 2 Factorias al proyecto. Funciona correctamente.
 
 # 22 de Enero
 * Implementado el patrón Factory Method.
