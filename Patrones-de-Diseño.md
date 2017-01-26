@@ -153,7 +153,7 @@ No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema
 
  4. Decorator
 
- 5. Facade
+ 5. Facade: La arquitectura de Angular favorece la creación de componentes muy concretos sin la necesidad de crear subsistemas complejos. En nuestro sistemas, desarrollamos los componentes en horizontal, y no en vertical que genere dependencias.
 
  6. Flyweight
 
