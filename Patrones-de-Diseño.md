@@ -153,7 +153,7 @@ No hemos implementado ningún patrón de este tipo, ya que dado nuestro problema
 
  4. Decorator: No necesitamos añadir responsabilidades adicionales en tiempo de ejecucion. Las responsabilidades estan asignadas a cada clase concreta. Si hay que definir nuevas responsabilidades se tira de nuevas interfaces.
 
- 5. Facade: La arquitectura de Angular favorece la creación de componentes muy concretos sin la necesidad de crear subsistemas complejos. En nuestro sistemas, desarrollamos los componentes en horizontal, y no en vertical que genere dependencias.
+ 5. Facade: La arquitectura de Angular favorece la creación de componentes muy concretos sin la necesidad de crear fachadas que interactuen con subsistemas complejos. En nuestro sistema, desarrollamos los componentes en horizontal, y no en vertical que genere dependencias.
 
  6. Flyweight: Este patron no es aplicable a nuestro proyecto. No necesitamos ahorro en almacenamiento.
 
