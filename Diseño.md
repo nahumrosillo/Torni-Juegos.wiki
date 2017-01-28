@@ -1,6 +1,6 @@
 # Arquitectura
 
-![Arquitectura en 3 Capas](https://github.com/nahumrosillo/Torni-Juegos/blob/master/Torni-Juegos/figuresWiki/DisenoAngular.png)
+![Arquitectura en 3 Capas](https://github.com/nahumrosillo/Torni-Juegos/blob/master/Torni-Juegos/figuresWiki/DisenoAngular.jpg)
 
 ## Clase Usuario y Roles:
 
